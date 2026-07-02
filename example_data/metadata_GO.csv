@@ -1,0 +1,2559 @@
+GO_term,Term_Name_Clean,Ontology
+GO:0006082,Organic Acid Metabolic Process,Biological process
+GO:0006091,Generation Of Precursor Metabolites And Energy,Biological process
+GO:0006099,Tricarboxylic Acid Cycle,Biological process
+GO:0006101,Citrate Metabolic Process,Biological process
+GO:0008152,Metabolic Process,Biological process
+GO:0009060,Aerobic Respiration,Biological process
+GO:0009987,Cellular Process,Biological process
+GO:0015980,Energy Derivation By Oxidation Of Organic Compounds,Biological process
+GO:0019752,Carboxylic Acid Metabolic Process,Biological process
+GO:0043436,Oxoacid Metabolic Process,Biological process
+GO:0044237,Cellular Metabolic Process,Biological process
+GO:0044238,Primary Metabolic Process,Biological process
+GO:0044281,Small Molecule Metabolic Process,Biological process
+GO:0045333,Cellular Respiration,Biological process
+GO:0071704,Organic Substance Metabolic Process,Biological process
+GO:0072350,Tricarboxylic Acid Metabolic Process,Biological process
+GO:0003824,Catalytic Activity,Molecular Function
+GO:0003994,Aconitate Hydratase Activity,Molecular Function
+GO:0005488,Binding,Molecular Function
+GO:0005506,Iron Ion Binding,Molecular Function
+GO:0016829,Lyase Activity,Molecular Function
+GO:0016835,Carbon-Oxygen Lyase Activity,Molecular Function
+GO:0016836,Hydro-Lyase Activity,Molecular Function
+GO:0043167,Ion Binding,Molecular Function
+GO:0043169,Cation Binding,Molecular Function
+GO:0046872,Metal Ion Binding,Molecular Function
+GO:0046914,Transition Metal Ion Binding,Molecular Function
+GO:0047780,Citrate Dehydratase Activity,Molecular Function
+GO:0051536,Iron-Sulfur Cluster Binding,Molecular Function
+GO:0051538,"3 Iron, 4 Sulfur Cluster Binding",Molecular Function
+GO:0051539,"4 Iron, 4 Sulfur Cluster Binding",Molecular Function
+GO:0051540,Metal Cluster Binding,Molecular Function
+GO:0005622,Intracellular Anatomical Structure,Cellular Component
+GO:0005737,Cytoplasm,Cellular Component
+GO:0005739,Mitochondrion,Cellular Component
+GO:0005829,Cytosol,Cellular Component
+GO:0043226,Organelle,Cellular Component
+GO:0043227,Membrane-Bounded Organelle,Cellular Component
+GO:0043229,Intracellular Organelle,Cellular Component
+GO:0043231,Intracellular Membrane-Bounded Organelle,Cellular Component
+GO:0110165,Cellular Anatomical Entity,Cellular Component
+GO:0002262,Myeloid Cell Homeostasis,Biological process
+GO:0002376,Immune System Process,Biological process
+GO:0002520,Immune System Development,Biological process
+GO:0006725,Cellular Aromatic Compound Metabolic Process,Biological process
+GO:0006778,Porphyrin-Containing Compound Metabolic Process,Biological process
+GO:0006779,Porphyrin-Containing Compound Biosynthetic Process,Biological process
+GO:0006782,Protoporphyrinogen Ix Biosynthetic Process,Biological process
+GO:0006783,Heme Biosynthetic Process,Biological process
+GO:0006807,Nitrogen Compound Metabolic Process,Biological process
+GO:0007275,Multicellular Organism Development,Biological process
+GO:0009058,Biosynthetic Process,Biological process
+GO:0009059,Macromolecule Biosynthetic Process,Biological process
+GO:0018130,Heterocycle Biosynthetic Process,Biological process
+GO:0019438,Aromatic Compound Biosynthetic Process,Biological process
+GO:0019538,Protein Metabolic Process,Biological process
+GO:0020027,Hemoglobin Metabolic Process,Biological process
+GO:0030097,Hemopoiesis,Biological process
+GO:0030099,Myeloid Cell Differentiation,Biological process
+GO:0030154,Cell Differentiation,Biological process
+GO:0030218,Erythrocyte Differentiation,Biological process
+GO:0032501,Multicellular Organismal Process,Biological process
+GO:0032502,Developmental Process,Biological process
+GO:0033013,Tetrapyrrole Metabolic Process,Biological process
+GO:0033014,Tetrapyrrole Biosynthetic Process,Biological process
+GO:0034101,Erythrocyte Homeostasis,Biological process
+GO:0034641,Cellular Nitrogen Compound Metabolic Process,Biological process
+GO:0034645,Cellular Macromolecule Biosynthetic Process,Biological process
+GO:0042168,Heme Metabolic Process,Biological process
+GO:0042440,Pigment Metabolic Process,Biological process
+GO:0042541,Hemoglobin Biosynthetic Process,Biological process
+GO:0042592,Homeostatic Process,Biological process
+GO:0043170,Macromolecule Metabolic Process,Biological process
+GO:0044249,Cellular Biosynthetic Process,Biological process
+GO:0044260,Cellular Macromolecule Metabolic Process,Biological process
+GO:0044271,Cellular Nitrogen Compound Biosynthetic Process,Biological process
+GO:0046148,Pigment Biosynthetic Process,Biological process
+GO:0046483,Heterocycle Metabolic Process,Biological process
+GO:0046501,Protoporphyrinogen Ix Metabolic Process,Biological process
+GO:0048513,Animal Organ Development,Biological process
+GO:0048534,Hematopoietic Or Lymphoid Organ Development,Biological process
+GO:0048731,System Development,Biological process
+GO:0048856,Anatomical Structure Development,Biological process
+GO:0048869,Cellular Developmental Process,Biological process
+GO:0048872,Homeostasis Of Number Of Cells,Biological process
+GO:0050896,Response To Stimulus,Biological process
+GO:0065007,Biological Regulation,Biological process
+GO:0065008,Regulation Of Biological Quality,Biological process
+GO:1901360,Organic Cyclic Compound Metabolic Process,Biological process
+GO:1901362,Organic Cyclic Compound Biosynthetic Process,Biological process
+GO:1901564,Organonitrogen Compound Metabolic Process,Biological process
+GO:1901566,Organonitrogen Compound Biosynthetic Process,Biological process
+GO:1901576,Organic Substance Biosynthetic Process,Biological process
+GO:0003870,5-Aminolevulinate Synthase Activity,Molecular Function
+GO:0016410,N-Acyltransferase Activity,Molecular Function
+GO:0016740,Transferase Activity,Molecular Function
+GO:0016746,Acyltransferase Activity,Molecular Function
+GO:0016747,"Acyltransferase Activity, Transferring Groups Other Than Amino-Acyl Groups",Molecular Function
+GO:0016748,Succinyltransferase Activity,Molecular Function
+GO:0016749,N-Succinyltransferase Activity,Molecular Function
+GO:0019842,Vitamin Binding,Molecular Function
+GO:0030170,Pyridoxal Phosphate Binding,Molecular Function
+GO:0036094,Small Molecule Binding,Molecular Function
+GO:0043168,Anion Binding,Molecular Function
+GO:0070279,Vitamin B6 Binding,Molecular Function
+GO:0097159,Organic Cyclic Compound Binding,Molecular Function
+GO:1901363,Heterocyclic Compound Binding,Molecular Function
+GO:0005740,Mitochondrial Envelope,Cellular Component
+GO:0005743,Mitochondrial Inner Membrane,Cellular Component
+GO:0005759,Mitochondrial Matrix,Cellular Component
+GO:0016020,Membrane,Cellular Component
+GO:0019866,Organelle Inner Membrane,Cellular Component
+GO:0031090,Organelle Membrane,Cellular Component
+GO:0031966,Mitochondrial Membrane,Cellular Component
+GO:0031967,Organelle Envelope,Cellular Component
+GO:0031974,Membrane-Enclosed Lumen,Cellular Component
+GO:0031975,Envelope,Cellular Component
+GO:0043233,Organelle Lumen,Cellular Component
+GO:0070013,Intracellular Organelle Lumen,Cellular Component
+GO:0000003,Reproduction,Biological process
+GO:0000122,Negative Regulation Of Transcription By Rna Polymerase Ii,Biological process
+GO:0001101,Response To Acid Chemical,Biological process
+GO:0001541,Ovarian Follicle Development,Biological process
+GO:0001817,Regulation Of Cytokine Production,Biological process
+GO:0001819,Positive Regulation Of Cytokine Production,Biological process
+GO:0001889,Liver Development,Biological process
+GO:0002237,Response To Molecule Of Bacterial Origin,Biological process
+GO:0002682,Regulation Of Immune System Process,Biological process
+GO:0002683,Negative Regulation Of Immune System Process,Biological process
+GO:0002694,Regulation Of Leukocyte Activation,Biological process
+GO:0002695,Negative Regulation Of Leukocyte Activation,Biological process
+GO:0002761,Regulation Of Myeloid Leukocyte Differentiation,Biological process
+GO:0003006,Developmental Process Involved In Reproduction,Biological process
+GO:0006139,Nucleobase-Containing Compound Metabolic Process,Biological process
+GO:0006351,"Transcription, Dna-Templated",Biological process
+GO:0006355,"Regulation Of Transcription, Dna-Templated",Biological process
+GO:0006357,Regulation Of Transcription By Rna Polymerase Ii,Biological process
+GO:0006366,Transcription By Rna Polymerase Ii,Biological process
+GO:0006915,Apoptotic Process,Biological process
+GO:0006950,Response To Stress,Biological process
+GO:0006952,Defense Response,Biological process
+GO:0007154,Cell Communication,Biological process
+GO:0007162,Negative Regulation Of Cell Adhesion,Biological process
+GO:0007165,Signal Transduction,Biological process
+GO:0007399,Nervous System Development,Biological process
+GO:0007548,Sex Differentiation,Biological process
+GO:0008219,Cell Death,Biological process
+GO:0008283,Cell Population Proliferation,Biological process
+GO:0008285,Negative Regulation Of Cell Population Proliferation,Biological process
+GO:0008406,Gonad Development,Biological process
+GO:0008585,Female Gonad Development,Biological process
+GO:0009605,Response To External Stimulus,Biological process
+GO:0009607,Response To Biotic Stimulus,Biological process
+GO:0009617,Response To Bacterium,Biological process
+GO:0009653,Anatomical Structure Morphogenesis,Biological process
+GO:0009719,Response To Endogenous Stimulus,Biological process
+GO:0009790,Embryo Development,Biological process
+GO:0009792,Embryo Development Ending In Birth Or Egg Hatching,Biological process
+GO:0009887,Animal Organ Morphogenesis,Biological process
+GO:0009888,Tissue Development,Biological process
+GO:0009889,Regulation Of Biosynthetic Process,Biological process
+GO:0009890,Negative Regulation Of Biosynthetic Process,Biological process
+GO:0009891,Positive Regulation Of Biosynthetic Process,Biological process
+GO:0009892,Negative Regulation Of Metabolic Process,Biological process
+GO:0009893,Positive Regulation Of Metabolic Process,Biological process
+GO:0010033,Response To Organic Substance,Biological process
+GO:0010243,Response To Organonitrogen Compound,Biological process
+GO:0010467,Gene Expression,Biological process
+GO:0010468,Regulation Of Gene Expression,Biological process
+GO:0010556,Regulation Of Macromolecule Biosynthetic Process,Biological process
+GO:0010557,Positive Regulation Of Macromolecule Biosynthetic Process,Biological process
+GO:0010558,Negative Regulation Of Macromolecule Biosynthetic Process,Biological process
+GO:0010604,Positive Regulation Of Macromolecule Metabolic Process,Biological process
+GO:0010605,Negative Regulation Of Macromolecule Metabolic Process,Biological process
+GO:0010628,Positive Regulation Of Gene Expression,Biological process
+GO:0010941,Regulation Of Cell Death,Biological process
+GO:0010966,Regulation Of Phosphate Transport,Biological process
+GO:0012501,Programmed Cell Death,Biological process
+GO:0016070,Rna Metabolic Process,Biological process
+GO:0019219,Regulation Of Nucleobase-Containing Compound Metabolic Process,Biological process
+GO:0019222,Regulation Of Metabolic Process,Biological process
+GO:0022008,Neurogenesis,Biological process
+GO:0022407,Regulation Of Cell-Cell Adhesion,Biological process
+GO:0022408,Negative Regulation Of Cell-Cell Adhesion,Biological process
+GO:0022414,Reproductive Process,Biological process
+GO:0022612,Gland Morphogenesis,Biological process
+GO:0023052,Signaling,Biological process
+GO:0030155,Regulation Of Cell Adhesion,Biological process
+GO:0030182,Neuron Differentiation,Biological process
+GO:0030855,Epithelial Cell Differentiation,Biological process
+GO:0030856,Regulation Of Epithelial Cell Differentiation,Biological process
+GO:0031099,Regeneration,Biological process
+GO:0031100,Animal Organ Regeneration,Biological process
+GO:0031323,Regulation Of Cellular Metabolic Process,Biological process
+GO:0031324,Negative Regulation Of Cellular Metabolic Process,Biological process
+GO:0031325,Positive Regulation Of Cellular Metabolic Process,Biological process
+GO:0031326,Regulation Of Cellular Biosynthetic Process,Biological process
+GO:0031327,Negative Regulation Of Cellular Biosynthetic Process,Biological process
+GO:0031328,Positive Regulation Of Cellular Biosynthetic Process,Biological process
+GO:0031347,Regulation Of Defense Response,Biological process
+GO:0031349,Positive Regulation Of Defense Response,Biological process
+GO:0032101,Regulation Of Response To External Stimulus,Biological process
+GO:0032103,Positive Regulation Of Response To External Stimulus,Biological process
+GO:0032496,Response To Lipopolysaccharide,Biological process
+GO:0032774,Rna Biosynthetic Process,Biological process
+GO:0032879,Regulation Of Localization,Biological process
+GO:0032944,Regulation Of Mononuclear Cell Proliferation,Biological process
+GO:0033554,Cellular Response To Stress,Biological process
+GO:0033993,Response To Lipid,Biological process
+GO:0034654,Nucleobase-Containing Compound Biosynthetic Process,Biological process
+GO:0034976,Response To Endoplasmic Reticulum Stress,Biological process
+GO:0035556,Intracellular Signal Transduction,Biological process
+GO:0036003,Positive Regulation Of Transcription From Rna Polymerase Ii Promoter In Response To Stress,Biological process
+GO:0042127,Regulation Of Cell Population Proliferation,Biological process
+GO:0042129,Regulation Of T Cell Proliferation,Biological process
+GO:0042221,Response To Chemical,Biological process
+GO:0042742,Defense Response To Bacterium,Biological process
+GO:0042981,Regulation Of Apoptotic Process,Biological process
+GO:0043009,Chordate Embryonic Development,Biological process
+GO:0043066,Negative Regulation Of Apoptotic Process,Biological process
+GO:0043067,Regulation Of Programmed Cell Death,Biological process
+GO:0043069,Negative Regulation Of Programmed Cell Death,Biological process
+GO:0043200,Response To Amino Acid,Biological process
+GO:0043207,Response To External Biotic Stimulus,Biological process
+GO:0043269,Regulation Of Ion Transport,Biological process
+GO:0043270,Positive Regulation Of Ion Transport,Biological process
+GO:0043523,Regulation Of Neuron Apoptotic Process,Biological process
+GO:0043524,Negative Regulation Of Neuron Apoptotic Process,Biological process
+GO:0043618,Regulation Of Transcription From Rna Polymerase Ii Promoter In Response To Stress,Biological process
+GO:0043620,Regulation Of Dna-Templated Transcription In Response To Stress,Biological process
+GO:0044070,Regulation Of Anion Transport,Biological process
+GO:0044419,Biological Process Involved In Interspecies Interaction Between Organisms,Biological process
+GO:0045137,Development Of Primary Sexual Characteristics,Biological process
+GO:0045444,Fat Cell Differentiation,Biological process
+GO:0045595,Regulation Of Cell Differentiation,Biological process
+GO:0045597,Positive Regulation Of Cell Differentiation,Biological process
+GO:0045598,Regulation Of Fat Cell Differentiation,Biological process
+GO:0045600,Positive Regulation Of Fat Cell Differentiation,Biological process
+GO:0045637,Regulation Of Myeloid Cell Differentiation,Biological process
+GO:0045667,Regulation Of Osteoblast Differentiation,Biological process
+GO:0045669,Positive Regulation Of Osteoblast Differentiation,Biological process
+GO:0045670,Regulation Of Osteoclast Differentiation,Biological process
+GO:0045892,"Negative Regulation Of Transcription, Dna-Templated",Biological process
+GO:0045893,"Positive Regulation Of Transcription, Dna-Templated",Biological process
+GO:0045934,Negative Regulation Of Nucleobase-Containing Compound Metabolic Process,Biological process
+GO:0045935,Positive Regulation Of Nucleobase-Containing Compound Metabolic Process,Biological process
+GO:0045944,Positive Regulation Of Transcription By Rna Polymerase Ii,Biological process
+GO:0046545,Development Of Primary Female Sexual Characteristics,Biological process
+GO:0046660,Female Sex Differentiation,Biological process
+GO:0048518,Positive Regulation Of Biological Process,Biological process
+GO:0048519,Negative Regulation Of Biological Process,Biological process
+GO:0048522,Positive Regulation Of Cellular Process,Biological process
+GO:0048523,Negative Regulation Of Cellular Process,Biological process
+GO:0048568,Embryonic Organ Development,Biological process
+GO:0048583,Regulation Of Response To Stimulus,Biological process
+GO:0048584,Positive Regulation Of Response To Stimulus,Biological process
+GO:0048608,Reproductive Structure Development,Biological process
+GO:0048699,Generation Of Neurons,Biological process
+GO:0048732,Gland Development,Biological process
+GO:0050670,Regulation Of Lymphocyte Proliferation,Biological process
+GO:0050673,Epithelial Cell Proliferation,Biological process
+GO:0050727,Regulation Of Inflammatory Response,Biological process
+GO:0050729,Positive Regulation Of Inflammatory Response,Biological process
+GO:0050789,Regulation Of Biological Process,Biological process
+GO:0050793,Regulation Of Developmental Process,Biological process
+GO:0050794,Regulation Of Cellular Process,Biological process
+GO:0050863,Regulation Of T Cell Activation,Biological process
+GO:0050865,Regulation Of Cell Activation,Biological process
+GO:0050866,Negative Regulation Of Cell Activation,Biological process
+GO:0050868,Negative Regulation Of T Cell Activation,Biological process
+GO:0050873,Brown Fat Cell Differentiation,Biological process
+GO:0051049,Regulation Of Transport,Biological process
+GO:0051050,Positive Regulation Of Transport,Biological process
+GO:0051094,Positive Regulation Of Developmental Process,Biological process
+GO:0051171,Regulation Of Nitrogen Compound Metabolic Process,Biological process
+GO:0051172,Negative Regulation Of Nitrogen Compound Metabolic Process,Biological process
+GO:0051173,Positive Regulation Of Nitrogen Compound Metabolic Process,Biological process
+GO:0051239,Regulation Of Multicellular Organismal Process,Biological process
+GO:0051240,Positive Regulation Of Multicellular Organismal Process,Biological process
+GO:0051249,Regulation Of Lymphocyte Activation,Biological process
+GO:0051250,Negative Regulation Of Lymphocyte Activation,Biological process
+GO:0051252,Regulation Of Rna Metabolic Process,Biological process
+GO:0051253,Negative Regulation Of Rna Metabolic Process,Biological process
+GO:0051254,Positive Regulation Of Rna Metabolic Process,Biological process
+GO:0051707,Response To Other Organism,Biological process
+GO:0051716,Cellular Response To Stimulus,Biological process
+GO:0060255,Regulation Of Macromolecule Metabolic Process,Biological process
+GO:0060429,Epithelium Development,Biological process
+GO:0060548,Negative Regulation Of Cell Death,Biological process
+GO:0061008,Hepaticobiliary System Development,Biological process
+GO:0061458,Reproductive System Development,Biological process
+GO:0070059,Intrinsic Apoptotic Signaling Pathway In Response To Endoplasmic Reticulum Stress,Biological process
+GO:0070167,Regulation Of Biomineral Tissue Development,Biological process
+GO:0070169,Positive Regulation Of Biomineral Tissue Development,Biological process
+GO:0070663,Regulation Of Leukocyte Proliferation,Biological process
+GO:0070887,Cellular Response To Chemical Stimulus,Biological process
+GO:0071229,Cellular Response To Acid Chemical,Biological process
+GO:0071230,Cellular Response To Amino Acid Stimulus,Biological process
+GO:0071310,Cellular Response To Organic Substance,Biological process
+GO:0071417,Cellular Response To Organonitrogen Compound,Biological process
+GO:0071495,Cellular Response To Endogenous Stimulus,Biological process
+GO:0072574,Hepatocyte Proliferation,Biological process
+GO:0072575,Epithelial Cell Proliferation Involved In Liver Morphogenesis,Biological process
+GO:0072576,Liver Morphogenesis,Biological process
+GO:0080090,Regulation Of Primary Metabolic Process,Biological process
+GO:0080134,Regulation Of Response To Stress,Biological process
+GO:0090304,Nucleic Acid Metabolic Process,Biological process
+GO:0097190,Apoptotic Signaling Pathway,Biological process
+GO:0097193,Intrinsic Apoptotic Signaling Pathway,Biological process
+GO:0097421,Liver Regeneration,Biological process
+GO:0097659,Nucleic Acid-Templated Transcription,Biological process
+GO:0098542,Defense Response To Other Organism,Biological process
+GO:0110149,Regulation Of Biomineralization,Biological process
+GO:0110151,Positive Regulation Of Biomineralization,Biological process
+GO:1901214,Regulation Of Neuron Death,Biological process
+GO:1901215,Negative Regulation Of Neuron Death,Biological process
+GO:1901698,Response To Nitrogen Compound,Biological process
+GO:1901699,Cellular Response To Nitrogen Compound,Biological process
+GO:1901700,Response To Oxygen-Containing Compound,Biological process
+GO:1901701,Cellular Response To Oxygen-Containing Compound,Biological process
+GO:1902105,Regulation Of Leukocyte Differentiation,Biological process
+GO:1902679,Negative Regulation Of Rna Biosynthetic Process,Biological process
+GO:1902680,Positive Regulation Of Rna Biosynthetic Process,Biological process
+GO:1903037,Regulation Of Leukocyte Cell-Cell Adhesion,Biological process
+GO:1903038,Negative Regulation Of Leukocyte Cell-Cell Adhesion,Biological process
+GO:1903506,Regulation Of Nucleic Acid-Templated Transcription,Biological process
+GO:1903507,Negative Regulation Of Nucleic Acid-Templated Transcription,Biological process
+GO:1903508,Positive Regulation Of Nucleic Acid-Templated Transcription,Biological process
+GO:1903706,Regulation Of Hemopoiesis,Biological process
+GO:1903793,Positive Regulation Of Anion Transport,Biological process
+GO:1990440,Positive Regulation Of Transcription From Rna Polymerase Ii Promoter In Response To Endoplasmic Reticulum Stress,Biological process
+GO:2000026,Regulation Of Multicellular Organismal Development,Biological process
+GO:2001141,Regulation Of Rna Biosynthetic Process,Biological process
+GO:0000976,Transcription Cis-Regulatory Region Binding,Molecular Function
+GO:0000977,Rna Polymerase Ii Transcription Regulatory Region Sequence-Specific Dna Binding,Molecular Function
+GO:0000978,Rna Polymerase Ii Cis-Regulatory Region Sequence-Specific Dna Binding,Molecular Function
+GO:0000979,Rna Polymerase Ii Core Promoter Sequence-Specific Dna Binding,Molecular Function
+GO:0000981,"Dna-Binding Transcription Factor Activity, Rna Polymerase Ii-Specific",Molecular Function
+GO:0000987,Cis-Regulatory Region Sequence-Specific Dna Binding,Molecular Function
+GO:0001046,Core Promoter Sequence-Specific Dna Binding,Molecular Function
+GO:0001067,Transcription Regulatory Region Nucleic Acid Binding,Molecular Function
+GO:0001216,Dna-Binding Transcription Activator Activity,Molecular Function
+GO:0001217,Dna-Binding Transcription Repressor Activity,Molecular Function
+GO:0001227,"Dna-Binding Transcription Repressor Activity, Rna Polymerase Ii-Specific",Molecular Function
+GO:0001228,"Dna-Binding Transcription Activator Activity, Rna Polymerase Ii-Specific",Molecular Function
+GO:0003676,Nucleic Acid Binding,Molecular Function
+GO:0003677,Dna Binding,Molecular Function
+GO:0003682,Chromatin Binding,Molecular Function
+GO:0003690,Double-Stranded Dna Binding,Molecular Function
+GO:0003700,Dna-Binding Transcription Factor Activity,Molecular Function
+GO:0005515,Protein Binding,Molecular Function
+GO:0019899,Enzyme Binding,Molecular Function
+GO:0019900,Kinase Binding,Molecular Function
+GO:0031490,Chromatin Dna Binding,Molecular Function
+GO:0035035,Histone Acetyltransferase Binding,Molecular Function
+GO:0042802,Identical Protein Binding,Molecular Function
+GO:0042803,Protein Homodimerization Activity,Molecular Function
+GO:0042826,Histone Deacetylase Binding,Molecular Function
+GO:0043565,Sequence-Specific Dna Binding,Molecular Function
+GO:0044389,Ubiquitin-Like Protein Ligase Binding,Molecular Function
+GO:0046983,Protein Dimerization Activity,Molecular Function
+GO:0140110,Transcription Regulator Activity,Molecular Function
+GO:1990837,Sequence-Specific Double-Stranded Dna Binding,Molecular Function
+GO:0000775,"Chromosome, Centromeric Region",Cellular Component
+GO:0000779,"Condensed Chromosome, Centromeric Region",Cellular Component
+GO:0000785,Chromatin,Cellular Component
+GO:0000793,Condensed Chromosome,Cellular Component
+GO:0005634,Nucleus,Cellular Component
+GO:0005654,Nucleoplasm,Cellular Component
+GO:0005667,Transcription Regulator Complex,Cellular Component
+GO:0005694,Chromosome,Cellular Component
+GO:0016363,Nuclear Matrix,Cellular Component
+GO:0031981,Nuclear Lumen,Cellular Component
+GO:0032991,Protein-Containing Complex,Cellular Component
+GO:0034399,Nuclear Periphery,Cellular Component
+GO:0043228,Non-Membrane-Bounded Organelle,Cellular Component
+GO:0043232,Intracellular Non-Membrane-Bounded Organelle,Cellular Component
+GO:0090575,Rna Polymerase Ii Transcription Regulator Complex,Cellular Component
+GO:0098687,Chromosomal Region,Cellular Component
+GO:0140513,Nuclear Protein-Containing Complex,Cellular Component
+GO:0001523,Retinoid Metabolic Process,Biological process
+GO:0005975,Carbohydrate Metabolic Process,Biological process
+GO:0006066,Alcohol Metabolic Process,Biological process
+GO:0006071,Glycerol Metabolic Process,Biological process
+GO:0006629,Lipid Metabolic Process,Biological process
+GO:0006638,Neutral Lipid Metabolic Process,Biological process
+GO:0006639,Acylglycerol Metabolic Process,Biological process
+GO:0006641,Triglyceride Metabolic Process,Biological process
+GO:0006651,Diacylglycerol Biosynthetic Process,Biological process
+GO:0006720,Isoprenoid Metabolic Process,Biological process
+GO:0006721,Terpenoid Metabolic Process,Biological process
+GO:0008610,Lipid Biosynthetic Process,Biological process
+GO:0010817,Regulation Of Hormone Levels,Biological process
+GO:0016101,Diterpenoid Metabolic Process,Biological process
+GO:0019400,Alditol Metabolic Process,Biological process
+GO:0019432,Triglyceride Biosynthetic Process,Biological process
+GO:0019751,Polyol Metabolic Process,Biological process
+GO:0034308,Primary Alcohol Metabolic Process,Biological process
+GO:0034754,Cellular Hormone Metabolic Process,Biological process
+GO:0042445,Hormone Metabolic Process,Biological process
+GO:0042572,Retinol Metabolic Process,Biological process
+GO:0044255,Cellular Lipid Metabolic Process,Biological process
+GO:0044262,Cellular Carbohydrate Metabolic Process,Biological process
+GO:0045017,Glycerolipid Biosynthetic Process,Biological process
+GO:0046339,Diacylglycerol Metabolic Process,Biological process
+GO:0046460,Neutral Lipid Biosynthetic Process,Biological process
+GO:0046463,Acylglycerol Biosynthetic Process,Biological process
+GO:0046486,Glycerolipid Metabolic Process,Biological process
+GO:0048878,Chemical Homeostasis,Biological process
+GO:0055088,Lipid Homeostasis,Biological process
+GO:0061959,Response To (R)-Carnitine,Biological process
+GO:0080135,Regulation Of Cellular Response To Stress,Biological process
+GO:0120254,Olefinic Compound Metabolic Process,Biological process
+GO:1901615,Organic Hydroxy Compound Metabolic Process,Biological process
+GO:1905897,Regulation Of Response To Endoplasmic Reticulum Stress,Biological process
+GO:0004144,Diacylglycerol O-Acyltransferase Activity,Molecular Function
+GO:0008374,O-Acyltransferase Activity,Molecular Function
+GO:0016411,Acylglycerol O-Acyltransferase Activity,Molecular Function
+GO:0050252,Retinol O-Fatty-Acyltransferase Activity,Molecular Function
+GO:0005783,Endoplasmic Reticulum,Cellular Component
+GO:0005789,Endoplasmic Reticulum Membrane,Cellular Component
+GO:0005811,Lipid Droplet,Cellular Component
+GO:0012505,Endomembrane System,Cellular Component
+GO:0016021,Integral Component Of Membrane,Cellular Component
+GO:0031224,Intrinsic Component Of Membrane,Cellular Component
+GO:0031984,Organelle Subcompartment,Cellular Component
+GO:0042175,Nuclear Outer Membrane-Endoplasmic Reticulum Membrane Network,Cellular Component
+GO:0048471,Perinuclear Region Of Cytoplasm,Cellular Component
+GO:0097038,Perinuclear Endoplasmic Reticulum,Cellular Component
+GO:0098827,Endoplasmic Reticulum Subcompartment,Cellular Component
+GO:1990578,Perinuclear Endoplasmic Reticulum Membrane,Cellular Component
+GO:0000266,Mitochondrial Fission,Biological process
+GO:0003373,Dynamin Family Protein Polymerization Involved In Membrane Fission,Biological process
+GO:0003374,Dynamin Family Protein Polymerization Involved In Mitochondrial Fission,Biological process
+GO:0006996,Organelle Organization,Biological process
+GO:0007005,Mitochondrion Organization,Biological process
+GO:0007031,Peroxisome Organization,Biological process
+GO:0008637,Apoptotic Mitochondrial Changes,Biological process
+GO:0016043,Cellular Component Organization,Biological process
+GO:0016559,Peroxisome Fission,Biological process
+GO:0022607,Cellular Component Assembly,Biological process
+GO:0043653,Mitochondrial Fragmentation Involved In Apoptotic Process,Biological process
+GO:0043933,Protein-Containing Complex Organization,Biological process
+GO:0044085,Cellular Component Biogenesis,Biological process
+GO:0048285,Organelle Fission,Biological process
+GO:0048511,Rhythmic Process,Biological process
+GO:0051258,Protein Polymerization,Biological process
+GO:0051259,Protein Complex Oligomerization,Biological process
+GO:0061024,Membrane Organization,Biological process
+GO:0065003,Protein-Containing Complex Assembly,Biological process
+GO:0071840,Cellular Component Organization Or Biogenesis,Biological process
+GO:0090148,Membrane Fission,Biological process
+GO:0000166,Nucleotide Binding,Molecular Function
+GO:0003924,Gtpase Activity,Molecular Function
+GO:0005525,Gtp Binding,Molecular Function
+GO:0008017,Microtubule Binding,Molecular Function
+GO:0008092,Cytoskeletal Protein Binding,Molecular Function
+GO:0008289,Lipid Binding,Molecular Function
+GO:0015631,Tubulin Binding,Molecular Function
+GO:0016462,Pyrophosphatase Activity,Molecular Function
+GO:0016787,Hydrolase Activity,Molecular Function
+GO:0016817,"Hydrolase Activity, Acting On Acid Anhydrides",Molecular Function
+GO:0016818,"Hydrolase Activity, Acting On Acid Anhydrides, In Phosphorus-Containing Anhydrides",Molecular Function
+GO:0017076,Purine Nucleotide Binding,Molecular Function
+GO:0017111,Nucleoside-Triphosphatase Activity,Molecular Function
+GO:0019001,Guanyl Nucleotide Binding,Molecular Function
+GO:0032553,Ribonucleotide Binding,Molecular Function
+GO:0032555,Purine Ribonucleotide Binding,Molecular Function
+GO:0032561,Guanyl Ribonucleotide Binding,Molecular Function
+GO:0035639,Purine Ribonucleoside Triphosphate Binding,Molecular Function
+GO:0097367,Carbohydrate Derivative Binding,Molecular Function
+GO:1901265,Nucleoside Phosphate Binding,Molecular Function
+GO:0005741,Mitochondrial Outer Membrane,Cellular Component
+GO:0005777,Peroxisome,Cellular Component
+GO:0005794,Golgi Apparatus,Cellular Component
+GO:0005856,Cytoskeleton,Cellular Component
+GO:0005874,Microtubule,Cellular Component
+GO:0005886,Plasma Membrane,Cellular Component
+GO:0005905,Clathrin-Coated Pit,Cellular Component
+GO:0008021,Synaptic Vesicle,Cellular Component
+GO:0012506,Vesicle Membrane,Cellular Component
+GO:0015630,Microtubule Cytoskeleton,Cellular Component
+GO:0019867,Outer Membrane,Cellular Component
+GO:0030054,Cell Junction,Cellular Component
+GO:0030133,Transport Vesicle,Cellular Component
+GO:0030658,Transport Vesicle Membrane,Cellular Component
+GO:0030659,Cytoplasmic Vesicle Membrane,Cellular Component
+GO:0030672,Synaptic Vesicle Membrane,Cellular Component
+GO:0031410,Cytoplasmic Vesicle,Cellular Component
+GO:0031968,Organelle Outer Membrane,Cellular Component
+GO:0031982,Vesicle,Cellular Component
+GO:0042579,Microbody,Cellular Component
+GO:0045202,Synapse,Cellular Component
+GO:0070161,Anchoring Junction,Cellular Component
+GO:0070382,Exocytic Vesicle,Cellular Component
+GO:0071944,Cell Periphery,Cellular Component
+GO:0097708,Intracellular Vesicle,Cellular Component
+GO:0098588,Bounding Membrane Of Organelle,Cellular Component
+GO:0098590,Plasma Membrane Region,Cellular Component
+GO:0098793,Presynapse,Cellular Component
+GO:0099080,Supramolecular Complex,Cellular Component
+GO:0099081,Supramolecular Polymer,Cellular Component
+GO:0099501,Exocytic Vesicle Membrane,Cellular Component
+GO:0099503,Secretory Vesicle,Cellular Component
+GO:0099512,Supramolecular Fiber,Cellular Component
+GO:0099513,Polymeric Cytoskeletal Fiber,Cellular Component
+GO:0001704,Formation Of Primary Germ Layer,Biological process
+GO:0001706,Endoderm Formation,Biological process
+GO:0006470,Protein Dephosphorylation,Biological process
+GO:0006793,Phosphorus Metabolic Process,Biological process
+GO:0006796,Phosphate-Containing Compound Metabolic Process,Biological process
+GO:0007369,Gastrulation,Biological process
+GO:0007492,Endoderm Development,Biological process
+GO:0009966,Regulation Of Signal Transduction,Biological process
+GO:0009968,Negative Regulation Of Signal Transduction,Biological process
+GO:0010646,Regulation Of Cell Communication,Biological process
+GO:0010648,Negative Regulation Of Cell Communication,Biological process
+GO:0016311,Dephosphorylation,Biological process
+GO:0023051,Regulation Of Signaling,Biological process
+GO:0023057,Negative Regulation Of Signaling,Biological process
+GO:0036211,Protein Modification Process,Biological process
+GO:0043408,Regulation Of Mapk Cascade,Biological process
+GO:0043409,Negative Regulation Of Mapk Cascade,Biological process
+GO:0043412,Macromolecule Modification,Biological process
+GO:0048585,Negative Regulation Of Response To Stimulus,Biological process
+GO:0048598,Embryonic Morphogenesis,Biological process
+GO:0048646,Anatomical Structure Formation Involved In Morphogenesis,Biological process
+GO:1902531,Regulation Of Intracellular Signal Transduction,Biological process
+GO:1902532,Negative Regulation Of Intracellular Signal Transduction,Biological process
+GO:0004721,Phosphoprotein Phosphatase Activity,Molecular Function
+GO:0004722,Protein Serine/Threonine Phosphatase Activity,Molecular Function
+GO:0004725,Protein Tyrosine Phosphatase Activity,Molecular Function
+GO:0008138,Protein Tyrosine/Serine/Threonine Phosphatase Activity,Molecular Function
+GO:0008330,Protein Tyrosine/Threonine Phosphatase Activity,Molecular Function
+GO:0016788,"Hydrolase Activity, Acting On Ester Bonds",Molecular Function
+GO:0016791,Phosphatase Activity,Molecular Function
+GO:0017017,Map Kinase Tyrosine/Serine/Threonine Phosphatase Activity,Molecular Function
+GO:0017018,Myosin Phosphatase Activity,Molecular Function
+GO:0033549,Map Kinase Phosphatase Activity,Molecular Function
+GO:0042578,Phosphoric Ester Hydrolase Activity,Molecular Function
+GO:0140096,"Catalytic Activity, Acting On A Protein",Molecular Function
+GO:0006631,Fatty Acid Metabolic Process,Biological process
+GO:0032787,Monocarboxylic Acid Metabolic Process,Biological process
+GO:0001501,Skeletal System Development,Biological process
+GO:0001654,Eye Development,Biological process
+GO:0007423,Sensory Organ Development,Biological process
+GO:0007623,Circadian Rhythm,Biological process
+GO:0032922,Circadian Regulation Of Gene Expression,Biological process
+GO:0043010,Camera-Type Eye Development,Biological process
+GO:0048562,Embryonic Organ Morphogenesis,Biological process
+GO:0048592,Eye Morphogenesis,Biological process
+GO:0048593,Camera-Type Eye Morphogenesis,Biological process
+GO:0048701,Embryonic Cranial Skeleton Morphogenesis,Biological process
+GO:0048703,Embryonic Viscerocranium Morphogenesis,Biological process
+GO:0048704,Embryonic Skeletal System Morphogenesis,Biological process
+GO:0048705,Skeletal System Morphogenesis,Biological process
+GO:0048706,Embryonic Skeletal System Development,Biological process
+GO:0048880,Sensory System Development,Biological process
+GO:0060041,Retina Development In Camera-Type Eye,Biological process
+GO:0060042,Retina Morphogenesis In Camera-Type Eye,Biological process
+GO:0060059,Embryonic Retina Morphogenesis In Camera-Type Eye,Biological process
+GO:0090596,Sensory Organ Morphogenesis,Biological process
+GO:0150063,Visual System Development,Biological process
+GO:1904888,Cranial Skeletal System Development,Biological process
+GO:0008270,Zinc Ion Binding,Molecular Function
+GO:0010385,Double-Stranded Methylated Dna Binding,Molecular Function
+GO:0044729,Hemi-Methylated Dna-Binding,Molecular Function
+GO:1990841,Promoter-Specific Chromatin Binding,Molecular Function
+GO:0001838,Embryonic Epithelial Tube Formation,Biological process
+GO:0001841,Neural Tube Formation,Biological process
+GO:0001843,Neural Tube Closure,Biological process
+GO:0002009,Morphogenesis Of An Epithelium,Biological process
+GO:0006468,Protein Phosphorylation,Biological process
+GO:0008589,Regulation Of Smoothened Signaling Pathway,Biological process
+GO:0010737,Protein Kinase A Signaling,Biological process
+GO:0014020,Primary Neural Tube Formation,Biological process
+GO:0016310,Phosphorylation,Biological process
+GO:0016331,Morphogenesis Of Embryonic Epithelium,Biological process
+GO:0021915,Neural Tube Development,Biological process
+GO:0030162,Regulation Of Proteolysis,Biological process
+GO:0035148,Tube Formation,Biological process
+GO:0035239,Tube Morphogenesis,Biological process
+GO:0035295,Tube Development,Biological process
+GO:0045879,Negative Regulation Of Smoothened Signaling Pathway,Biological process
+GO:0048729,Tissue Morphogenesis,Biological process
+GO:0051246,Regulation Of Protein Metabolic Process,Biological process
+GO:0060562,Epithelial Tube Morphogenesis,Biological process
+GO:0060606,Tube Closure,Biological process
+GO:0070613,Regulation Of Protein Processing,Biological process
+GO:0072175,Epithelial Tube Formation,Biological process
+GO:1901620,Regulation Of Smoothened Signaling Pathway Involved In Dorsal/Ventral Neural Tube Patterning,Biological process
+GO:1901621,Negative Regulation Of Smoothened Signaling Pathway Involved In Dorsal/Ventral Neural Tube Patterning,Biological process
+GO:1903317,Regulation Of Protein Maturation,Biological process
+GO:0000287,Magnesium Ion Binding,Molecular Function
+GO:0004672,Protein Kinase Activity,Molecular Function
+GO:0004674,Protein Serine/Threonine Kinase Activity,Molecular Function
+GO:0004679,Amp-Activated Protein Kinase Activity,Molecular Function
+GO:0004690,Cyclic Nucleotide-Dependent Protein Kinase Activity,Molecular Function
+GO:0004691,Camp-Dependent Protein Kinase Activity,Molecular Function
+GO:0005524,Atp Binding,Molecular Function
+GO:0016301,Kinase Activity,Molecular Function
+GO:0016772,"Transferase Activity, Transferring Phosphorus-Containing Groups",Molecular Function
+GO:0016773,"Phosphotransferase Activity, Alcohol Group As Acceptor",Molecular Function
+GO:0030554,Adenyl Nucleotide Binding,Molecular Function
+GO:0031625,Ubiquitin Protein Ligase Binding,Molecular Function
+GO:0032559,Adenyl Ribonucleotide Binding,Molecular Function
+GO:0106310,Protein Serine Kinase Activity,Molecular Function
+GO:0005813,Centrosome,Cellular Component
+GO:0005815,Microtubule Organizing Center,Cellular Component
+GO:0005929,Cilium,Cellular Component
+GO:0042995,Cell Projection,Cellular Component
+GO:0097546,Ciliary Base,Cellular Component
+GO:0120025,Plasma Membrane Bounded Cell Projection,Cellular Component
+GO:0090305,Nucleic Acid Phosphodiester Bond Hydrolysis,Biological process
+GO:0090501,Rna Phosphodiester Bond Hydrolysis,Biological process
+GO:0090502,"Rna Phosphodiester Bond Hydrolysis, Endonucleolytic",Biological process
+GO:0003723,Rna Binding,Molecular Function
+GO:0004518,Nuclease Activity,Molecular Function
+GO:0004519,Endonuclease Activity,Molecular Function
+GO:0004521,Endoribonuclease Activity,Molecular Function
+GO:0004540,Ribonuclease Activity,Molecular Function
+GO:0140098,"Catalytic Activity, Acting On Rna",Molecular Function
+GO:0140640,"Catalytic Activity, Acting On A Nucleic Acid",Molecular Function
+GO:0005576,Extracellular Region,Cellular Component
+GO:0006412,Translation,Biological process
+GO:0006518,Peptide Metabolic Process,Biological process
+GO:0043043,Peptide Biosynthetic Process,Biological process
+GO:0043603,Cellular Amide Metabolic Process,Biological process
+GO:0043604,Amide Biosynthetic Process,Biological process
+GO:0003735,Structural Constituent Of Ribosome,Molecular Function
+GO:0005198,Structural Molecule Activity,Molecular Function
+GO:0005840,Ribosome,Cellular Component
+GO:0001525,Angiogenesis,Biological process
+GO:0001568,Blood Vessel Development,Biological process
+GO:0001666,Response To Hypoxia,Biological process
+GO:0001944,Vasculature Development,Biological process
+GO:0009628,Response To Abiotic Stimulus,Biological process
+GO:0036293,Response To Decreased Oxygen Levels,Biological process
+GO:0036294,Cellular Response To Decreased Oxygen Levels,Biological process
+GO:0048514,Blood Vessel Morphogenesis,Biological process
+GO:0070482,Response To Oxygen Levels,Biological process
+GO:0071453,Cellular Response To Oxygen Levels,Biological process
+GO:0071456,Cellular Response To Hypoxia,Biological process
+GO:0072359,Circulatory System Development,Biological process
+GO:0016604,Nuclear Body,Cellular Component
+GO:0016607,Nuclear Speck,Cellular Component
+GO:0003008,System Process,Biological process
+GO:0006810,Transport,Biological process
+GO:0006869,Lipid Transport,Biological process
+GO:0007586,Digestion,Biological process
+GO:0010876,Lipid Localization,Biological process
+GO:0015849,Organic Acid Transport,Biological process
+GO:0015908,Fatty Acid Transport,Biological process
+GO:0022600,Digestive System Process,Biological process
+GO:0033036,Macromolecule Localization,Biological process
+GO:0050892,Intestinal Absorption,Biological process
+GO:0051179,Localization,Biological process
+GO:0051234,Establishment Of Localization,Biological process
+GO:0071702,Organic Substance Transport,Biological process
+GO:0098856,Intestinal Lipid Absorption,Biological process
+GO:0005504,Fatty Acid Binding,Molecular Function
+GO:0031406,Carboxylic Acid Binding,Molecular Function
+GO:0033293,Monocarboxylic Acid Binding,Molecular Function
+GO:0016830,Carbon-Carbon Lyase Activity,Molecular Function
+GO:0016831,Carboxy-Lyase Activity,Molecular Function
+GO:0000959,Mitochondrial Rna Metabolic Process,Biological process
+GO:0000963,Mitochondrial Rna Processing,Biological process
+GO:0000964,Mitochondrial Rna 5-End Processing,Biological process
+GO:0000965,Mitochondrial Rna 3-End Processing,Biological process
+GO:0000966,Rna 5-End Processing,Biological process
+GO:0001510,Rna Methylation,Biological process
+GO:0006396,Rna Processing,Biological process
+GO:0006399,Trna Metabolic Process,Biological process
+GO:0006400,Trna Modification,Biological process
+GO:0006520,Cellular Amino Acid Metabolic Process,Biological process
+GO:0006549,Isoleucine Metabolic Process,Biological process
+GO:0006550,Isoleucine Catabolic Process,Biological process
+GO:0006635,Fatty Acid Beta-Oxidation,Biological process
+GO:0006694,Steroid Biosynthetic Process,Biological process
+GO:0006699,Bile Acid Biosynthetic Process,Biological process
+GO:0008033,Trna Processing,Biological process
+GO:0008202,Steroid Metabolic Process,Biological process
+GO:0008206,Bile Acid Metabolic Process,Biological process
+GO:0008207,C21-Steroid Hormone Metabolic Process,Biological process
+GO:0008209,Androgen Metabolic Process,Biological process
+GO:0008210,Estrogen Metabolic Process,Biological process
+GO:0009056,Catabolic Process,Biological process
+GO:0009062,Fatty Acid Catabolic Process,Biological process
+GO:0009063,Cellular Amino Acid Catabolic Process,Biological process
+GO:0009081,Branched-Chain Amino Acid Metabolic Process,Biological process
+GO:0009083,Branched-Chain Amino Acid Catabolic Process,Biological process
+GO:0009451,Rna Modification,Biological process
+GO:0016042,Lipid Catabolic Process,Biological process
+GO:0016053,Organic Acid Biosynthetic Process,Biological process
+GO:0016054,Organic Acid Catabolic Process,Biological process
+GO:0019395,Fatty Acid Oxidation,Biological process
+GO:0030258,Lipid Modification,Biological process
+GO:0030488,Trna Methylation,Biological process
+GO:0031123,Rna 3-End Processing,Biological process
+GO:0032259,Methylation,Biological process
+GO:0034440,Lipid Oxidation,Biological process
+GO:0034470,Ncrna Processing,Biological process
+GO:0034660,Ncrna Metabolic Process,Biological process
+GO:0042180,Cellular Ketone Metabolic Process,Biological process
+GO:0042780,Trna 3-End Processing,Biological process
+GO:0043414,Macromolecule Methylation,Biological process
+GO:0044242,Cellular Lipid Catabolic Process,Biological process
+GO:0044248,Cellular Catabolic Process,Biological process
+GO:0044282,Small Molecule Catabolic Process,Biological process
+GO:0044283,Small Molecule Biosynthetic Process,Biological process
+GO:0046394,Carboxylic Acid Biosynthetic Process,Biological process
+GO:0046395,Carboxylic Acid Catabolic Process,Biological process
+GO:0051260,Protein Homooligomerization,Biological process
+GO:0051262,Protein Tetramerization,Biological process
+GO:0051289,Protein Homotetramerization,Biological process
+GO:0070525,Trna Threonylcarbamoyladenosine Metabolic Process,Biological process
+GO:0070900,Mitochondrial Trna Modification,Biological process
+GO:0070901,Mitochondrial Trna Methylation,Biological process
+GO:0072329,Monocarboxylic Acid Catabolic Process,Biological process
+GO:0072330,Monocarboxylic Acid Biosynthetic Process,Biological process
+GO:0090646,Mitochondrial Trna Processing,Biological process
+GO:0097745,Mitochondrial Trna 5-End Processing,Biological process
+GO:0099116,Trna 5-End Processing,Biological process
+GO:0140053,Mitochondrial Gene Expression,Biological process
+GO:1900864,Mitochondrial Rna Modification,Biological process
+GO:1901565,Organonitrogen Compound Catabolic Process,Biological process
+GO:1901575,Organic Substance Catabolic Process,Biological process
+GO:1901605,Alpha-Amino Acid Metabolic Process,Biological process
+GO:1901606,Alpha-Amino Acid Catabolic Process,Biological process
+GO:1901617,Organic Hydroxy Compound Biosynthetic Process,Biological process
+GO:1990180,Mitochondrial Trna 3-End Processing,Biological process
+GO:0000049,Trna Binding,Molecular Function
+GO:0003857,3-Hydroxyacyl-Coa Dehydrogenase Activity,Molecular Function
+GO:0004303,Estradiol 17-Beta-Dehydrogenase Activity,Molecular Function
+GO:0008709,Cholate 7-Alpha-Dehydrogenase Activity,Molecular Function
+GO:0016229,Steroid Dehydrogenase Activity,Molecular Function
+GO:0016491,Oxidoreductase Activity,Molecular Function
+GO:0016614,"Oxidoreductase Activity, Acting On Ch-Oh Group Of Donors",Molecular Function
+GO:0016616,"Oxidoreductase Activity, Acting On The Ch-Oh Group Of Donors, Nad Or Nadp As Acceptor",Molecular Function
+GO:0030283,Testosterone Dehydrogenase [Nad(P)] Activity,Molecular Function
+GO:0033764,"Steroid Dehydrogenase Activity, Acting On The Ch-Oh Group Of Donors, Nad Or Nadp As Acceptor",Molecular Function
+GO:0044594,17-Beta-Hydroxysteroid Dehydrogenase (Nad+) Activity,Molecular Function
+GO:0047035,Testosterone Dehydrogenase (Nad+) Activity,Molecular Function
+GO:0047044,"Androstan-3-Alpha,17-Beta-Diol Dehydrogenase Activity",Molecular Function
+GO:0106281,Chenodeoxycholate 7-Alpha-Dehydrogenase (Nad+) Activity,Molecular Function
+GO:0009295,Nucleoid,Cellular Component
+GO:0030677,Ribonuclease P Complex,Cellular Component
+GO:0030678,Mitochondrial Ribonuclease P Complex,Cellular Component
+GO:0034708,Methyltransferase Complex,Cellular Component
+GO:0042645,Mitochondrial Nucleoid,Cellular Component
+GO:0043527,Trna Methyltransferase Complex,Cellular Component
+GO:0098798,Mitochondrial Protein-Containing Complex,Cellular Component
+GO:1902494,Catalytic Complex,Cellular Component
+GO:1902555,Endoribonuclease Complex,Cellular Component
+GO:1990234,Transferase Complex,Cellular Component
+GO:1990904,Ribonucleoprotein Complex,Cellular Component
+GO:0001503,Ossification,Biological process
+GO:0001649,Osteoblast Differentiation,Biological process
+GO:0002076,Osteoblast Development,Biological process
+GO:0010035,Response To Inorganic Substance,Biological process
+GO:0010038,Response To Metal Ion,Biological process
+GO:0048468,Cell Development,Biological process
+GO:0051592,Response To Calcium Ion,Biological process
+GO:0051726,Regulation Of Cell Cycle,Biological process
+GO:0071241,Cellular Response To Inorganic Substance,Biological process
+GO:0071248,Cellular Response To Metal Ion,Biological process
+GO:0071277,Cellular Response To Calcium Ion,Biological process
+GO:0001221,Transcription Coregulator Binding,Molecular Function
+GO:0008134,Transcription Factor Binding,Molecular Function
+GO:0017053,Transcription Repressor Complex,Cellular Component
+GO:0035976,Transcription Factor Ap-1 Complex,Cellular Component
+GO:0007010,Cytoskeleton Organization,Biological process
+GO:0007015,Actin Filament Organization,Biological process
+GO:0008064,Regulation Of Actin Polymerization Or Depolymerization,Biological process
+GO:0008203,Cholesterol Metabolic Process,Biological process
+GO:0010639,Negative Regulation Of Organelle Organization,Biological process
+GO:0015850,Organic Hydroxy Compound Transport,Biological process
+GO:0015918,Sterol Transport,Biological process
+GO:0016125,Sterol Metabolic Process,Biological process
+GO:0016477,Cell Migration,Biological process
+GO:0030029,Actin Filament-Based Process,Biological process
+GO:0030030,Cell Projection Organization,Biological process
+GO:0030036,Actin Cytoskeleton Organization,Biological process
+GO:0030299,Intestinal Cholesterol Absorption,Biological process
+GO:0030301,Cholesterol Transport,Biological process
+GO:0030832,Regulation Of Actin Filament Length,Biological process
+GO:0030834,Regulation Of Actin Filament Depolymerization,Biological process
+GO:0030835,Negative Regulation Of Actin Filament Depolymerization,Biological process
+GO:0031529,Ruffle Organization,Biological process
+GO:0032535,Regulation Of Cellular Component Size,Biological process
+GO:0032956,Regulation Of Actin Cytoskeleton Organization,Biological process
+GO:0032970,Regulation Of Actin Filament-Based Process,Biological process
+GO:0033043,Regulation Of Organelle Organization,Biological process
+GO:0042632,Cholesterol Homeostasis,Biological process
+GO:0043242,Negative Regulation Of Protein-Containing Complex Disassembly,Biological process
+GO:0043244,Regulation Of Protein-Containing Complex Disassembly,Biological process
+GO:0044241,Lipid Digestion,Biological process
+GO:0048870,Cell Motility,Biological process
+GO:0051017,Actin Filament Bundle Assembly,Biological process
+GO:0051128,Regulation Of Cellular Component Organization,Biological process
+GO:0051129,Negative Regulation Of Cellular Component Organization,Biological process
+GO:0051493,Regulation Of Cytoskeleton Organization,Biological process
+GO:0051494,Negative Regulation Of Cytoskeleton Organization,Biological process
+GO:0055092,Sterol Homeostasis,Biological process
+GO:0061572,Actin Filament Bundle Organization,Biological process
+GO:0090066,Regulation Of Anatomical Structure Size,Biological process
+GO:0097435,Supramolecular Fiber Organization,Biological process
+GO:0110053,Regulation Of Actin Filament Organization,Biological process
+GO:0120036,Plasma Membrane Bounded Cell Projection Organization,Biological process
+GO:1901879,Regulation Of Protein Depolymerization,Biological process
+GO:1901880,Negative Regulation Of Protein Depolymerization,Biological process
+GO:1902652,Secondary Alcohol Metabolic Process,Biological process
+GO:1902903,Regulation Of Supramolecular Fiber Organization,Biological process
+GO:1902904,Negative Regulation Of Supramolecular Fiber Organization,Biological process
+GO:0003779,Actin Binding,Molecular Function
+GO:0003785,Actin Monomer Binding,Molecular Function
+GO:0044877,Protein-Containing Complex Binding,Molecular Function
+GO:0051015,Actin Filament Binding,Molecular Function
+GO:0001725,Stress Fiber,Cellular Component
+GO:0001726,Ruffle,Cellular Component
+GO:0005903,Brush Border,Cellular Component
+GO:0005925,Focal Adhesion,Cellular Component
+GO:0015629,Actin Cytoskeleton,Cellular Component
+GO:0030055,Cell-Substrate Junction,Cellular Component
+GO:0031252,Cell Leading Edge,Cellular Component
+GO:0031253,Cell Projection Membrane,Cellular Component
+GO:0031526,Brush Border Membrane,Cellular Component
+GO:0032153,Cell Division Site,Cellular Component
+GO:0032154,Cleavage Furrow,Cellular Component
+GO:0032432,Actin Filament Bundle,Cellular Component
+GO:0042641,Actomyosin,Cellular Component
+GO:0097517,Contractile Actin Filament Bundle,Cellular Component
+GO:0098862,Cluster Of Actin-Based Cell Projections,Cellular Component
+GO:0006508,Proteolysis,Biological process
+GO:0009057,Macromolecule Catabolic Process,Biological process
+GO:0016567,Protein Ubiquitination,Biological process
+GO:0019941,Modification-Dependent Protein Catabolic Process,Biological process
+GO:0030163,Protein Catabolic Process,Biological process
+GO:0032446,Protein Modification By Small Protein Conjugation,Biological process
+GO:0043632,Modification-Dependent Macromolecule Catabolic Process,Biological process
+GO:0044265,Cellular Macromolecule Catabolic Process,Biological process
+GO:0051603,Proteolysis Involved In Protein Catabolic Process,Biological process
+GO:0070647,Protein Modification By Small Protein Conjugation Or Removal,Biological process
+GO:0031386,Protein Tag,Molecular Function
+GO:0015934,Large Ribosomal Subunit,Cellular Component
+GO:0022625,Cytosolic Large Ribosomal Subunit,Cellular Component
+GO:0022626,Cytosolic Ribosome,Cellular Component
+GO:0044391,Ribosomal Subunit,Cellular Component
+GO:0001558,Regulation Of Cell Growth,Biological process
+GO:0001655,Urogenital System Development,Biological process
+GO:0007155,Cell Adhesion,Biological process
+GO:0007267,Cell-Cell Signaling,Biological process
+GO:0007528,Neuromuscular Junction Development,Biological process
+GO:0008284,Positive Regulation Of Cell Population Proliferation,Biological process
+GO:0009611,Response To Wounding,Biological process
+GO:0031102,Neuron Projection Regeneration,Biological process
+GO:0031103,Axon Regeneration,Biological process
+GO:0031175,Neuron Projection Development,Biological process
+GO:0034330,Cell Junction Organization,Biological process
+GO:0040008,Regulation Of Growth,Biological process
+GO:0048666,Neuron Development,Biological process
+GO:0048678,Response To Axon Injury,Biological process
+GO:0050808,Synapse Organization,Biological process
+GO:0061564,Axon Development,Biological process
+GO:0043394,Proteoglycan Binding,Molecular Function
+GO:0005604,Basement Membrane,Cellular Component
+GO:0005615,Extracellular Space,Cellular Component
+GO:0030312,External Encapsulating Structure,Cellular Component
+GO:0031012,Extracellular Matrix,Cellular Component
+GO:0062023,Collagen-Containing Extracellular Matrix,Cellular Component
+GO:0098636,Protein Complex Involved In Cell Adhesion,Cellular Component
+GO:0004175,Endopeptidase Activity,Molecular Function
+GO:0004252,Serine-Type Endopeptidase Activity,Molecular Function
+GO:0008233,Peptidase Activity,Molecular Function
+GO:0008236,Serine-Type Peptidase Activity,Molecular Function
+GO:0017171,Serine Hydrolase Activity,Molecular Function
+GO:0004190,Aspartic-Type Endopeptidase Activity,Molecular Function
+GO:0070001,Aspartic-Type Peptidase Activity,Molecular Function
+GO:0007166,Cell Surface Receptor Signaling Pathway,Biological process
+GO:0016055,Wnt Signaling Pathway,Biological process
+GO:0198738,Cell-Cell Signaling By Wnt,Biological process
+GO:1905114,Cell Surface Receptor Signaling Pathway Involved In Cell-Cell Signaling,Biological process
+GO:0035064,Methylated Histone Binding,Molecular Function
+GO:0042393,Histone Binding,Molecular Function
+GO:0140030,Modification-Dependent Protein Binding,Molecular Function
+GO:0140034,Methylation-Dependent Protein Binding,Molecular Function
+GO:0006163,Purine Nucleotide Metabolic Process,Biological process
+GO:0006164,Purine Nucleotide Biosynthetic Process,Biological process
+GO:0006182,Cgmp Biosynthetic Process,Biological process
+GO:0006753,Nucleoside Phosphate Metabolic Process,Biological process
+GO:0007167,Enzyme-Linked Receptor Protein Signaling Pathway,Biological process
+GO:0007168,Receptor Guanylyl Cyclase Signaling Pathway,Biological process
+GO:0009117,Nucleotide Metabolic Process,Biological process
+GO:0009150,Purine Ribonucleotide Metabolic Process,Biological process
+GO:0009152,Purine Ribonucleotide Biosynthetic Process,Biological process
+GO:0009165,Nucleotide Biosynthetic Process,Biological process
+GO:0009187,Cyclic Nucleotide Metabolic Process,Biological process
+GO:0009190,Cyclic Nucleotide Biosynthetic Process,Biological process
+GO:0009259,Ribonucleotide Metabolic Process,Biological process
+GO:0009260,Ribonucleotide Biosynthetic Process,Biological process
+GO:0019637,Organophosphate Metabolic Process,Biological process
+GO:0019693,Ribose Phosphate Metabolic Process,Biological process
+GO:0046068,Cgmp Metabolic Process,Biological process
+GO:0046390,Ribose Phosphate Biosynthetic Process,Biological process
+GO:0052652,Cyclic Purine Nucleotide Metabolic Process,Biological process
+GO:0055086,Nucleobase-Containing Small Molecule Metabolic Process,Biological process
+GO:0072521,Purine-Containing Compound Metabolic Process,Biological process
+GO:0072522,Purine-Containing Compound Biosynthetic Process,Biological process
+GO:0090407,Organophosphate Biosynthetic Process,Biological process
+GO:1901135,Carbohydrate Derivative Metabolic Process,Biological process
+GO:1901137,Carbohydrate Derivative Biosynthetic Process,Biological process
+GO:1901293,Nucleoside Phosphate Biosynthetic Process,Biological process
+GO:0001653,Peptide Receptor Activity,Molecular Function
+GO:0004383,Guanylate Cyclase Activity,Molecular Function
+GO:0009975,Cyclase Activity,Molecular Function
+GO:0016849,Phosphorus-Oxygen Lyase Activity,Molecular Function
+GO:0017046,Peptide Hormone Binding,Molecular Function
+GO:0033218,Amide Binding,Molecular Function
+GO:0038023,Signaling Receptor Activity,Molecular Function
+GO:0042277,Peptide Binding,Molecular Function
+GO:0042562,Hormone Binding,Molecular Function
+GO:0060089,Molecular Transducer Activity,Molecular Function
+GO:0000209,Protein Polyubiquitination,Biological process
+GO:0004842,Ubiquitin-Protein Transferase Activity,Molecular Function
+GO:0019787,Ubiquitin-Like Protein Transferase Activity,Molecular Function
+GO:0061631,Ubiquitin Conjugating Enzyme Activity,Molecular Function
+GO:0061650,Ubiquitin-Like Protein Conjugating Enzyme Activity,Molecular Function
+GO:0090398,Cellular Senescence,Biological process
+GO:0005201,Extracellular Matrix Structural Constituent,Molecular Function
+GO:0005539,Glycosaminoglycan Binding,Molecular Function
+GO:0008201,Heparin Binding,Molecular Function
+GO:1901681,Sulfur Compound Binding,Molecular Function
+GO:0000280,Nuclear Division,Biological process
+GO:0000712,Resolution Of Meiotic Recombination Intermediates,Biological process
+GO:0006259,Dna Metabolic Process,Biological process
+GO:0006310,Dna Recombination,Biological process
+GO:0007049,Cell Cycle,Biological process
+GO:0007059,Chromosome Segregation,Biological process
+GO:0007127,Meiosis I,Biological process
+GO:0007131,Reciprocal Meiotic Recombination,Biological process
+GO:0022402,Cell Cycle Process,Biological process
+GO:0032392,Dna Geometric Change,Biological process
+GO:0032508,Dna Duplex Unwinding,Biological process
+GO:0035825,Homologous Recombination,Biological process
+GO:0045132,Meiotic Chromosome Segregation,Biological process
+GO:0051276,Chromosome Organization,Biological process
+GO:0051304,Chromosome Separation,Biological process
+GO:0051307,Meiotic Chromosome Separation,Biological process
+GO:0051321,Meiotic Cell Cycle,Biological process
+GO:0061982,Meiosis I Cell Cycle Process,Biological process
+GO:0071103,Dna Conformation Change,Biological process
+GO:0098813,Nuclear Chromosome Segregation,Biological process
+GO:0140013,Meiotic Nuclear Division,Biological process
+GO:0140527,Reciprocal Homologous Recombination,Biological process
+GO:1903046,Meiotic Cell Cycle Process,Biological process
+GO:0003678,Dna Helicase Activity,Molecular Function
+GO:0004386,Helicase Activity,Molecular Function
+GO:0008094,"Atp-Dependent Activity, Acting On Dna",Molecular Function
+GO:0016887,Atp Hydrolysis Activity,Molecular Function
+GO:0140097,"Catalytic Activity, Acting On Dna",Molecular Function
+GO:0140657,Atp-Dependent Activity,Molecular Function
+GO:0019843,Rrna Binding,Molecular Function
+GO:0015935,Small Ribosomal Subunit,Cellular Component
+GO:0006511,Ubiquitin-Dependent Protein Catabolic Process,Biological process
+GO:0009894,Regulation Of Catabolic Process,Biological process
+GO:0009896,Positive Regulation Of Catabolic Process,Biological process
+GO:0031329,Regulation Of Cellular Catabolic Process,Biological process
+GO:0031331,Positive Regulation Of Cellular Catabolic Process,Biological process
+GO:0032434,Regulation Of Proteasomal Ubiquitin-Dependent Protein Catabolic Process,Biological process
+GO:0032436,Positive Regulation Of Proteasomal Ubiquitin-Dependent Protein Catabolic Process,Biological process
+GO:0042176,Regulation Of Protein Catabolic Process,Biological process
+GO:0045732,Positive Regulation Of Protein Catabolic Process,Biological process
+GO:0045862,Positive Regulation Of Proteolysis,Biological process
+GO:0051247,Positive Regulation Of Protein Metabolic Process,Biological process
+GO:0061136,Regulation Of Proteasomal Protein Catabolic Process,Biological process
+GO:1901800,Positive Regulation Of Proteasomal Protein Catabolic Process,Biological process
+GO:1903050,Regulation Of Proteolysis Involved In Protein Catabolic Process,Biological process
+GO:1903052,Positive Regulation Of Proteolysis Involved In Protein Catabolic Process,Biological process
+GO:2000058,Regulation Of Ubiquitin-Dependent Protein Catabolic Process,Biological process
+GO:2000060,Positive Regulation Of Ubiquitin-Dependent Protein Catabolic Process,Biological process
+GO:0031624,Ubiquitin Conjugating Enzyme Binding,Molecular Function
+GO:0044390,Ubiquitin-Like Protein Conjugating Enzyme Binding,Molecular Function
+GO:0061630,Ubiquitin Protein Ligase Activity,Molecular Function
+GO:0061659,Ubiquitin-Like Protein Ligase Activity,Molecular Function
+GO:0000151,Ubiquitin Ligase Complex,Cellular Component
+GO:0140535,Intracellular Protein-Containing Complex,Cellular Component
+GO:0000038,Very Long-Chain Fatty Acid Metabolic Process,Biological process
+GO:0006633,Fatty Acid Biosynthetic Process,Biological process
+GO:0006636,Unsaturated Fatty Acid Biosynthetic Process,Biological process
+GO:0006637,Acyl-Coa Metabolic Process,Biological process
+GO:0006643,Membrane Lipid Metabolic Process,Biological process
+GO:0006665,Sphingolipid Metabolic Process,Biological process
+GO:0006790,Sulfur Compound Metabolic Process,Biological process
+GO:0019367,"Fatty Acid Elongation, Saturated Fatty Acid",Biological process
+GO:0019368,"Fatty Acid Elongation, Unsaturated Fatty Acid",Biological process
+GO:0030148,Sphingolipid Biosynthetic Process,Biological process
+GO:0030497,Fatty Acid Elongation,Biological process
+GO:0033559,Unsaturated Fatty Acid Metabolic Process,Biological process
+GO:0033865,Nucleoside Bisphosphate Metabolic Process,Biological process
+GO:0033866,Nucleoside Bisphosphate Biosynthetic Process,Biological process
+GO:0033875,Ribonucleoside Bisphosphate Metabolic Process,Biological process
+GO:0034030,Ribonucleoside Bisphosphate Biosynthetic Process,Biological process
+GO:0034032,Purine Nucleoside Bisphosphate Metabolic Process,Biological process
+GO:0034033,Purine Nucleoside Bisphosphate Biosynthetic Process,Biological process
+GO:0034625,"Fatty Acid Elongation, Monounsaturated Fatty Acid",Biological process
+GO:0034626,"Fatty Acid Elongation, Polyunsaturated Fatty Acid",Biological process
+GO:0035336,Long-Chain Fatty-Acyl-Coa Metabolic Process,Biological process
+GO:0035337,Fatty-Acyl-Coa Metabolic Process,Biological process
+GO:0035338,Long-Chain Fatty-Acyl-Coa Biosynthetic Process,Biological process
+GO:0035383,Thioester Metabolic Process,Biological process
+GO:0035384,Thioester Biosynthetic Process,Biological process
+GO:0042761,Very Long-Chain Fatty Acid Biosynthetic Process,Biological process
+GO:0044272,Sulfur Compound Biosynthetic Process,Biological process
+GO:0046467,Membrane Lipid Biosynthetic Process,Biological process
+GO:0046949,Fatty-Acyl-Coa Biosynthetic Process,Biological process
+GO:0071616,Acyl-Coa Biosynthetic Process,Biological process
+GO:1901568,Fatty Acid Derivative Metabolic Process,Biological process
+GO:1901570,Fatty Acid Derivative Biosynthetic Process,Biological process
+GO:0004312,Fatty Acid Synthase Activity,Molecular Function
+GO:0009922,Fatty Acid Elongase Activity,Molecular Function
+GO:0102756,Very-Long-Chain 3-Ketoacyl-Coa Synthase Activity,Molecular Function
+GO:0030176,Integral Component Of Endoplasmic Reticulum Membrane,Cellular Component
+GO:0031227,Intrinsic Component Of Endoplasmic Reticulum Membrane,Cellular Component
+GO:0031300,Intrinsic Component Of Organelle Membrane,Cellular Component
+GO:0031301,Integral Component Of Organelle Membrane,Cellular Component
+GO:0048762,Mesenchymal Cell Differentiation,Biological process
+GO:0060485,Mesenchyme Development,Biological process
+GO:0043076,Megasporocyte Nucleus,Cellular Component
+GO:0002791,Regulation Of Peptide Secretion,Biological process
+GO:0002792,Negative Regulation Of Peptide Secretion,Biological process
+GO:0006109,Regulation Of Carbohydrate Metabolic Process,Biological process
+GO:0010563,Negative Regulation Of Phosphorus Metabolic Process,Biological process
+GO:0010675,Regulation Of Cellular Carbohydrate Metabolic Process,Biological process
+GO:0010677,Negative Regulation Of Cellular Carbohydrate Metabolic Process,Biological process
+GO:0010906,Regulation Of Glucose Metabolic Process,Biological process
+GO:0019220,Regulation Of Phosphate Metabolic Process,Biological process
+GO:0032880,Regulation Of Protein Localization,Biological process
+GO:0033673,Negative Regulation Of Kinase Activity,Biological process
+GO:0042325,Regulation Of Phosphorylation,Biological process
+GO:0042326,Negative Regulation Of Phosphorylation,Biological process
+GO:0043086,Negative Regulation Of Catalytic Activity,Biological process
+GO:0043549,Regulation Of Kinase Activity,Biological process
+GO:0044092,Negative Regulation Of Molecular Function,Biological process
+GO:0045912,Negative Regulation Of Carbohydrate Metabolic Process,Biological process
+GO:0045936,Negative Regulation Of Phosphate Metabolic Process,Biological process
+GO:0046883,Regulation Of Hormone Secretion,Biological process
+GO:0046888,Negative Regulation Of Hormone Secretion,Biological process
+GO:0050708,Regulation Of Protein Secretion,Biological process
+GO:0050709,Negative Regulation Of Protein Secretion,Biological process
+GO:0050790,Regulation Of Catalytic Activity,Biological process
+GO:0050796,Regulation Of Insulin Secretion,Biological process
+GO:0051046,Regulation Of Secretion,Biological process
+GO:0051048,Negative Regulation Of Secretion,Biological process
+GO:0051051,Negative Regulation Of Transport,Biological process
+GO:0051174,Regulation Of Phosphorus Metabolic Process,Biological process
+GO:0051223,Regulation Of Protein Transport,Biological process
+GO:0051224,Negative Regulation Of Protein Transport,Biological process
+GO:0051338,Regulation Of Transferase Activity,Biological process
+GO:0051348,Negative Regulation Of Transferase Activity,Biological process
+GO:0060341,Regulation Of Cellular Localization,Biological process
+GO:0062012,Regulation Of Small Molecule Metabolic Process,Biological process
+GO:0065009,Regulation Of Molecular Function,Biological process
+GO:0070201,Regulation Of Establishment Of Protein Localization,Biological process
+GO:0090087,Regulation Of Peptide Transport,Biological process
+GO:0090276,Regulation Of Peptide Hormone Secretion,Biological process
+GO:0090278,Negative Regulation Of Peptide Hormone Secretion,Biological process
+GO:1903530,Regulation Of Secretion By Cell,Biological process
+GO:1903531,Negative Regulation Of Secretion By Cell,Biological process
+GO:1903828,Negative Regulation Of Protein Localization,Biological process
+GO:1904950,Negative Regulation Of Establishment Of Protein Localization,Biological process
+GO:0005730,Nucleolus,Cellular Component
+GO:0009266,Response To Temperature Stimulus,Biological process
+GO:0009408,Response To Heat,Biological process
+GO:0034605,Cellular Response To Heat,Biological process
+GO:1900034,Regulation Of Cellular Response To Heat,Biological process
+GO:1900036,Positive Regulation Of Cellular Response To Heat,Biological process
+GO:0009725,Response To Hormone,Biological process
+GO:0030522,Intracellular Receptor Signaling Pathway,Biological process
+GO:0032870,Cellular Response To Hormone Stimulus,Biological process
+GO:0043434,Response To Peptide Hormone,Biological process
+GO:0043435,Response To Corticotropin-Releasing Hormone,Biological process
+GO:0071375,Cellular Response To Peptide Hormone Stimulus,Biological process
+GO:0071376,Cellular Response To Corticotropin-Releasing Hormone Stimulus,Biological process
+GO:1901652,Response To Peptide,Biological process
+GO:1901653,Cellular Response To Peptide,Biological process
+GO:0004879,Nuclear Receptor Activity,Molecular Function
+GO:0016922,Nuclear Receptor Binding,Molecular Function
+GO:0035259,Nuclear Glucocorticoid Receptor Binding,Molecular Function
+GO:0061629,Rna Polymerase Ii-Specific Dna-Binding Transcription Factor Binding,Molecular Function
+GO:0098531,Ligand-Activated Transcription Factor Activity,Molecular Function
+GO:0140297,Dna-Binding Transcription Factor Binding,Molecular Function
+GO:0006556,S-Adenosylmethionine Biosynthetic Process,Biological process
+GO:0006730,One-Carbon Metabolic Process,Biological process
+GO:0046500,S-Adenosylmethionine Metabolic Process,Biological process
+GO:0004478,Methionine Adenosyltransferase Activity,Molecular Function
+GO:0016765,"Transferase Activity, Transferring Alkyl Or Aryl (Other Than Methyl) Groups",Molecular Function
+GO:0048269,Methionine Adenosyltransferase Complex,Cellular Component
+GO:0003002,Regionalization,Biological process
+GO:0007389,Pattern Specification Process,Biological process
+GO:0009953,Dorsal/Ventral Pattern Formation,Biological process
+GO:0032006,Regulation Of Tor Signaling,Biological process
+GO:0032007,Negative Regulation Of Tor Signaling,Biological process
+GO:0071889,14-3-3 Protein Binding,Molecular Function
+GO:0006839,Mitochondrial Transport,Biological process
+GO:0006886,Intracellular Protein Transport,Biological process
+GO:0007006,Mitochondrial Membrane Organization,Biological process
+GO:0008104,Protein Localization,Biological process
+GO:0010257,Nadh Dehydrogenase Complex Assembly,Biological process
+GO:0015031,Protein Transport,Biological process
+GO:0032978,Protein Insertion Into Membrane From Inner Side,Biological process
+GO:0032979,Protein Insertion Into Mitochondrial Inner Membrane From Matrix,Biological process
+GO:0032981,Mitochondrial Respiratory Chain Complex I Assembly,Biological process
+GO:0033108,Mitochondrial Respiratory Chain Complex Assembly,Biological process
+GO:0033365,Protein Localization To Organelle,Biological process
+GO:0045184,Establishment Of Protein Localization,Biological process
+GO:0046907,Intracellular Transport,Biological process
+GO:0051205,Protein Insertion Into Membrane,Biological process
+GO:0051641,Cellular Localization,Biological process
+GO:0051649,Establishment Of Localization In Cell,Biological process
+GO:0051668,Localization Within Membrane,Biological process
+GO:0070585,Protein Localization To Mitochondrion,Biological process
+GO:0070727,Cellular Macromolecule Localization,Biological process
+GO:0071705,Nitrogen Compound Transport,Biological process
+GO:0072594,Establishment Of Protein Localization To Organelle,Biological process
+GO:0072655,Establishment Of Protein Localization To Mitochondrion,Biological process
+GO:0072657,Protein Localization To Membrane,Biological process
+GO:0090150,Establishment Of Protein Localization To Membrane,Biological process
+GO:0090151,Establishment Of Protein Localization To Mitochondrial Membrane,Biological process
+GO:0032977,Membrane Insertase Activity,Molecular Function
+GO:0043021,Ribonucleoprotein Complex Binding,Molecular Function
+GO:0043022,Ribosome Binding,Molecular Function
+GO:0097177,Mitochondrial Ribosome Binding,Molecular Function
+GO:0140104,Molecular Carrier Activity,Molecular Function
+GO:0140597,Protein Carrier Chaperone,Molecular Function
+GO:0031304,Intrinsic Component Of Mitochondrial Inner Membrane,Cellular Component
+GO:0031305,Integral Component Of Mitochondrial Inner Membrane,Cellular Component
+GO:0032592,Integral Component Of Mitochondrial Membrane,Cellular Component
+GO:0098573,Intrinsic Component Of Mitochondrial Membrane,Cellular Component
+GO:0070848,Response To Growth Factor,Biological process
+GO:0071363,Cellular Response To Growth Factor Stimulus,Biological process
+GO:0000165,Mapk Cascade,Biological process
+GO:0000288,"Nuclear-Transcribed Mrna Catabolic Process, Deadenylation-Dependent Decay",Biological process
+GO:0000956,Nuclear-Transcribed Mrna Catabolic Process,Biological process
+GO:0006401,Rna Catabolic Process,Biological process
+GO:0006402,Mrna Catabolic Process,Biological process
+GO:0006417,Regulation Of Translation,Biological process
+GO:0010608,Post-Transcriptional Regulation Of Gene Expression,Biological process
+GO:0010629,Negative Regulation Of Gene Expression,Biological process
+GO:0014070,Response To Organic Cyclic Compound,Biological process
+GO:0016071,Mrna Metabolic Process,Biological process
+GO:0017148,Negative Regulation Of Translation,Biological process
+GO:0019439,Aromatic Compound Catabolic Process,Biological process
+GO:0034097,Response To Cytokine,Biological process
+GO:0034248,Regulation Of Cellular Amide Metabolic Process,Biological process
+GO:0034249,Negative Regulation Of Cellular Amide Metabolic Process,Biological process
+GO:0034612,Response To Tumor Necrosis Factor,Biological process
+GO:0034655,Nucleobase-Containing Compound Catabolic Process,Biological process
+GO:0043487,Regulation Of Rna Stability,Biological process
+GO:0043488,Regulation Of Mrna Stability,Biological process
+GO:0044270,Cellular Nitrogen Compound Catabolic Process,Biological process
+GO:0044344,Cellular Response To Fibroblast Growth Factor Stimulus,Biological process
+GO:0045596,Negative Regulation Of Cell Differentiation,Biological process
+GO:0046700,Heterocycle Catabolic Process,Biological process
+GO:0048545,Response To Steroid Hormone,Biological process
+GO:0050779,Rna Destabilization,Biological process
+GO:0051093,Negative Regulation Of Developmental Process,Biological process
+GO:0051248,Negative Regulation Of Protein Metabolic Process,Biological process
+GO:0061013,Regulation Of Mrna Catabolic Process,Biological process
+GO:0061014,Positive Regulation Of Mrna Catabolic Process,Biological process
+GO:0061157,Mrna Destabilization,Biological process
+GO:0061158,3-Utr-Mediated Mrna Destabilization,Biological process
+GO:0070849,Response To Epidermal Growth Factor,Biological process
+GO:0071345,Cellular Response To Cytokine Stimulus,Biological process
+GO:0071356,Cellular Response To Tumor Necrosis Factor,Biological process
+GO:0071364,Cellular Response To Epidermal Growth Factor Stimulus,Biological process
+GO:0071383,Cellular Response To Steroid Hormone Stimulus,Biological process
+GO:0071396,Cellular Response To Lipid,Biological process
+GO:0071407,Cellular Response To Organic Cyclic Compound,Biological process
+GO:0071774,Response To Fibroblast Growth Factor,Biological process
+GO:1900151,"Regulation Of Nuclear-Transcribed Mrna Catabolic Process, Deadenylation-Dependent Decay",Biological process
+GO:1900153,"Positive Regulation Of Nuclear-Transcribed Mrna Catabolic Process, Deadenylation-Dependent Decay",Biological process
+GO:1901361,Organic Cyclic Compound Catabolic Process,Biological process
+GO:1903311,Regulation Of Mrna Metabolic Process,Biological process
+GO:1903313,Positive Regulation Of Mrna Metabolic Process,Biological process
+GO:2000112,Regulation Of Cellular Macromolecule Biosynthetic Process,Biological process
+GO:2000113,Negative Regulation Of Cellular Macromolecule Biosynthetic Process,Biological process
+GO:0003729,Mrna Binding,Molecular Function
+GO:0003730,Mrna 3-Utr Binding,Molecular Function
+GO:0035925,Mrna 3-Utr Au-Rich Region Binding,Molecular Function
+GO:0006364,Rrna Processing,Biological process
+GO:0016072,Rrna Metabolic Process,Biological process
+GO:0022613,Ribonucleoprotein Complex Biogenesis,Biological process
+GO:0042254,Ribosome Biogenesis,Biological process
+GO:0042274,Ribosomal Small Subunit Biogenesis,Biological process
+GO:0007596,Blood Coagulation,Biological process
+GO:0007599,Hemostasis,Biological process
+GO:0042060,Wound Healing,Biological process
+GO:0050817,Coagulation,Biological process
+GO:0050878,Regulation Of Body Fluid Levels,Biological process
+GO:0005507,Copper Ion Binding,Molecular Function
+GO:0009986,Cell Surface,Cellular Component
+GO:0001932,Regulation Of Protein Phosphorylation,Biological process
+GO:0001934,Positive Regulation Of Protein Phosphorylation,Biological process
+GO:0002090,Regulation Of Receptor Internalization,Biological process
+GO:0007140,Male Meiotic Nuclear Division,Biological process
+GO:0007276,Gamete Generation,Biological process
+GO:0009967,Positive Regulation Of Signal Transduction,Biological process
+GO:0010562,Positive Regulation Of Phosphorus Metabolic Process,Biological process
+GO:0010647,Positive Regulation Of Cell Communication,Biological process
+GO:0019953,Sexual Reproduction,Biological process
+GO:0022412,Cellular Process Involved In Reproduction In Multicellular Organism,Biological process
+GO:0023056,Positive Regulation Of Signaling,Biological process
+GO:0030100,Regulation Of Endocytosis,Biological process
+GO:0030111,Regulation Of Wnt Signaling Pathway,Biological process
+GO:0030177,Positive Regulation Of Wnt Signaling Pathway,Biological process
+GO:0031399,Regulation Of Protein Modification Process,Biological process
+GO:0031401,Positive Regulation Of Protein Modification Process,Biological process
+GO:0032504,Multicellular Organism Reproduction,Biological process
+GO:0042327,Positive Regulation Of Phosphorylation,Biological process
+GO:0045937,Positive Regulation Of Phosphate Metabolic Process,Biological process
+GO:0048232,Male Gamete Generation,Biological process
+GO:0048259,Regulation Of Receptor-Mediated Endocytosis,Biological process
+GO:0048609,Multicellular Organismal Reproductive Process,Biological process
+GO:0060070,Canonical Wnt Signaling Pathway,Biological process
+GO:0060627,Regulation Of Vesicle-Mediated Transport,Biological process
+GO:0060828,Regulation Of Canonical Wnt Signaling Pathway,Biological process
+GO:0090263,Positive Regulation Of Canonical Wnt Signaling Pathway,Biological process
+GO:1905936,Regulation Of Germ Cell Proliferation,Biological process
+GO:2000050,Regulation Of Non-Canonical Wnt Signaling Pathway,Biological process
+GO:2000052,Positive Regulation Of Non-Canonical Wnt Signaling Pathway,Biological process
+GO:2000241,Regulation Of Reproductive Process,Biological process
+GO:2000254,Regulation Of Male Germ Cell Proliferation,Biological process
+GO:0001664,G Protein-Coupled Receptor Binding,Molecular Function
+GO:0005102,Signaling Receptor Binding,Molecular Function
+GO:0006811,Ion Transport,Biological process
+GO:0006812,Cation Transport,Biological process
+GO:0006813,Potassium Ion Transport,Biological process
+GO:0030001,Metal Ion Transport,Biological process
+GO:0034220,Ion Transmembrane Transport,Biological process
+GO:0034762,Regulation Of Transmembrane Transport,Biological process
+GO:0034765,Regulation Of Ion Transmembrane Transport,Biological process
+GO:0055085,Transmembrane Transport,Biological process
+GO:0071805,Potassium Ion Transmembrane Transport,Biological process
+GO:0098655,Cation Transmembrane Transport,Biological process
+GO:0098660,Inorganic Ion Transmembrane Transport,Biological process
+GO:0098662,Inorganic Cation Transmembrane Transport,Biological process
+GO:0005215,Transporter Activity,Molecular Function
+GO:0005216,Ion Channel Activity,Molecular Function
+GO:0005244,Voltage-Gated Ion Channel Activity,Molecular Function
+GO:0005249,Voltage-Gated Potassium Channel Activity,Molecular Function
+GO:0005251,Delayed Rectifier Potassium Channel Activity,Molecular Function
+GO:0005261,Cation Channel Activity,Molecular Function
+GO:0005267,Potassium Channel Activity,Molecular Function
+GO:0008324,Cation Transmembrane Transporter Activity,Molecular Function
+GO:0015075,Ion Transmembrane Transporter Activity,Molecular Function
+GO:0015079,Potassium Ion Transmembrane Transporter Activity,Molecular Function
+GO:0015267,Channel Activity,Molecular Function
+GO:0015318,Inorganic Molecular Entity Transmembrane Transporter Activity,Molecular Function
+GO:0022803,Passive Transmembrane Transporter Activity,Molecular Function
+GO:0022832,Voltage-Gated Channel Activity,Molecular Function
+GO:0022836,Gated Channel Activity,Molecular Function
+GO:0022843,Voltage-Gated Cation Channel Activity,Molecular Function
+GO:0022857,Transmembrane Transporter Activity,Molecular Function
+GO:0022890,Inorganic Cation Transmembrane Transporter Activity,Molecular Function
+GO:0046873,Metal Ion Transmembrane Transporter Activity,Molecular Function
+GO:0005887,Integral Component Of Plasma Membrane,Cellular Component
+GO:0008076,Voltage-Gated Potassium Channel Complex,Cellular Component
+GO:0030424,Axon,Cellular Component
+GO:0030425,Dendrite,Cellular Component
+GO:0031226,Intrinsic Component Of Plasma Membrane,Cellular Component
+GO:0031256,Leading Edge Membrane,Cellular Component
+GO:0032589,Neuron Projection Membrane,Cellular Component
+GO:0032590,Dendrite Membrane,Cellular Component
+GO:0032809,Neuronal Cell Body Membrane,Cellular Component
+GO:0034702,Ion Channel Complex,Cellular Component
+GO:0034703,Cation Channel Complex,Cellular Component
+GO:0034705,Potassium Channel Complex,Cellular Component
+GO:0036477,Somatodendritic Compartment,Cellular Component
+GO:0042734,Presynaptic Membrane,Cellular Component
+GO:0043005,Neuron Projection,Cellular Component
+GO:0043025,Neuronal Cell Body,Cellular Component
+GO:0044297,Cell Body,Cellular Component
+GO:0044298,Cell Body Membrane,Cellular Component
+GO:0045211,Postsynaptic Membrane,Cellular Component
+GO:0097060,Synaptic Membrane,Cellular Component
+GO:0097447,Dendritic Tree,Cellular Component
+GO:0098794,Postsynapse,Cellular Component
+GO:0098796,Membrane Protein Complex,Cellular Component
+GO:0098797,Plasma Membrane Protein Complex,Cellular Component
+GO:1902495,Transmembrane Transporter Complex,Cellular Component
+GO:1990351,Transporter Complex,Cellular Component
+GO:0001516,Prostaglandin Biosynthetic Process,Biological process
+GO:0006690,Icosanoid Metabolic Process,Biological process
+GO:0006692,Prostanoid Metabolic Process,Biological process
+GO:0006693,Prostaglandin Metabolic Process,Biological process
+GO:0046456,Icosanoid Biosynthetic Process,Biological process
+GO:0046457,Prostanoid Biosynthetic Process,Biological process
+GO:0004497,Monooxygenase Activity,Molecular Function
+GO:0008116,Prostaglandin-I Synthase Activity,Molecular Function
+GO:0016705,"Oxidoreductase Activity, Acting On Paired Donors, With Incorporation Or Reduction Of Molecular Oxygen",Molecular Function
+GO:0016853,Isomerase Activity,Molecular Function
+GO:0016860,Intramolecular Oxidoreductase Activity,Molecular Function
+GO:0020037,Heme Binding,Molecular Function
+GO:0046906,Tetrapyrrole Binding,Molecular Function
+GO:0106256,Hydroperoxy Icosatetraenoate Dehydratase Activity,Molecular Function
+GO:0001676,Long-Chain Fatty Acid Metabolic Process,Biological process
+GO:0042759,Long-Chain Fatty Acid Biosynthetic Process,Biological process
+GO:0004467,Long-Chain Fatty Acid-Coa Ligase Activity,Molecular Function
+GO:0015645,Fatty Acid Ligase Activity,Molecular Function
+GO:0016405,Coa-Ligase Activity,Molecular Function
+GO:0016874,Ligase Activity,Molecular Function
+GO:0016877,"Ligase Activity, Forming Carbon-Sulfur Bonds",Molecular Function
+GO:0016878,Acid-Thiol Ligase Activity,Molecular Function
+GO:0030198,Extracellular Matrix Organization,Biological process
+GO:0043062,Extracellular Structure Organization,Biological process
+GO:0045229,External Encapsulating Structure Organization,Biological process
+GO:0004222,Metalloendopeptidase Activity,Molecular Function
+GO:0008237,Metallopeptidase Activity,Molecular Function
+GO:0090092,Regulation Of Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway,Biological process
+GO:0090101,Negative Regulation Of Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway,Biological process
+GO:0030246,Carbohydrate Binding,Molecular Function
+GO:0010171,Body Morphogenesis,Biological process
+GO:0060322,Head Development,Biological process
+GO:0060323,Head Morphogenesis,Biological process
+GO:0060324,Face Development,Biological process
+GO:0060325,Face Morphogenesis,Biological process
+GO:0006119,Oxidative Phosphorylation,Biological process
+GO:0006123,"Mitochondrial Electron Transport, Cytochrome C To Oxygen",Biological process
+GO:0019646,Aerobic Electron Transport Chain,Biological process
+GO:0022900,Electron Transport Chain,Biological process
+GO:0022904,Respiratory Electron Transport Chain,Biological process
+GO:0042773,Atp Synthesis Coupled Electron Transport,Biological process
+GO:0042775,Mitochondrial Atp Synthesis Coupled Electron Transport,Biological process
+GO:0004129,Cytochrome-C Oxidase Activity,Molecular Function
+GO:0009055,Electron Transfer Activity,Molecular Function
+GO:0015078,Proton Transmembrane Transporter Activity,Molecular Function
+GO:0015399,Primary Active Transmembrane Transporter Activity,Molecular Function
+GO:0015453,Oxidoreduction-Driven Active Transmembrane Transporter Activity,Molecular Function
+GO:0016675,"Oxidoreductase Activity, Acting On A Heme Group Of Donors",Molecular Function
+GO:0022804,Active Transmembrane Transporter Activity,Molecular Function
+GO:0022853,Active Ion Transmembrane Transporter Activity,Molecular Function
+GO:0005746,Mitochondrial Respirasome,Cellular Component
+GO:0005751,Mitochondrial Respiratory Chain Complex Iv,Cellular Component
+GO:0045277,Respiratory Chain Complex Iv,Cellular Component
+GO:0070069,Cytochrome Complex,Cellular Component
+GO:0070469,Respirasome,Cellular Component
+GO:0098800,Inner Mitochondrial Membrane Protein Complex,Cellular Component
+GO:0098803,Respiratory Chain Complex,Cellular Component
+GO:0006621,Protein Retention In Er Lumen,Biological process
+GO:0006888,Endoplasmic Reticulum To Golgi Vesicle-Mediated Transport,Biological process
+GO:0006890,"Retrograde Vesicle-Mediated Transport, Golgi To Endoplasmic Reticulum",Biological process
+GO:0016192,Vesicle-Mediated Transport,Biological process
+GO:0032507,Maintenance Of Protein Location In Cell,Biological process
+GO:0035437,Maintenance Of Protein Localization In Endoplasmic Reticulum,Biological process
+GO:0045185,Maintenance Of Protein Location,Biological process
+GO:0048193,Golgi Vesicle Transport,Biological process
+GO:0051235,Maintenance Of Location,Biological process
+GO:0051651,Maintenance Of Location In Cell,Biological process
+GO:0070972,Protein Localization To Endoplasmic Reticulum,Biological process
+GO:0072595,Maintenance Of Protein Localization In Organelle,Biological process
+GO:0005046,Kdel Sequence Binding,Molecular Function
+GO:0005048,Signal Sequence Binding,Molecular Function
+GO:0046923,Er Retention Sequence Binding,Molecular Function
+GO:0000139,Golgi Membrane,Cellular Component
+GO:0005798,Golgi-Associated Vesicle,Cellular Component
+GO:0005801,Cis-Golgi Network,Cellular Component
+GO:0030135,Coated Vesicle,Cellular Component
+GO:0030137,Copi-Coated Vesicle,Cellular Component
+GO:0030660,Golgi-Associated Vesicle Membrane,Cellular Component
+GO:0030662,Coated Vesicle Membrane,Cellular Component
+GO:0030663,Copi-Coated Vesicle Membrane,Cellular Component
+GO:0006354,"Dna-Templated Transcription, Elongation",Biological process
+GO:0006368,Transcription Elongation From Rna Polymerase Ii Promoter,Biological process
+GO:0000993,Rna Polymerase Ii Complex Binding,Molecular Function
+GO:0001098,Basal Transcription Machinery Binding,Molecular Function
+GO:0001099,Basal Rna Polymerase Ii Transcription Machinery Binding,Molecular Function
+GO:0043175,Rna Polymerase Core Enzyme Binding,Molecular Function
+GO:0070063,Rna Polymerase Binding,Molecular Function
+GO:0008023,Transcription Elongation Factor Complex,Cellular Component
+GO:0015936,Coenzyme A Metabolic Process,Biological process
+GO:0015937,Coenzyme A Biosynthetic Process,Biological process
+GO:0004594,Pantothenate Kinase Activity,Molecular Function
+GO:0009066,Aspartate Family Amino Acid Metabolic Process,Biological process
+GO:0003847,1-Alkyl-2-Acetylglycerophosphocholine Esterase Activity,Molecular Function
+GO:0004067,Asparaginase Activity,Molecular Function
+GO:0004620,Phospholipase Activity,Molecular Function
+GO:0004622,Lysophospholipase Activity,Molecular Function
+GO:0016298,Lipase Activity,Molecular Function
+GO:0016810,"Hydrolase Activity, Acting On Carbon-Nitrogen (But Not Peptide) Bonds",Molecular Function
+GO:0016811,"Hydrolase Activity, Acting On Carbon-Nitrogen (But Not Peptide) Bonds, In Linear Amides",Molecular Function
+GO:0052689,Carboxylic Ester Hydrolase Activity,Molecular Function
+GO:0102545,Phosphatidyl Phospholipase B Activity,Molecular Function
+GO:0010559,Regulation Of Glycoprotein Biosynthetic Process,Biological process
+GO:0010942,Positive Regulation Of Cell Death,Biological process
+GO:0010975,Regulation Of Neuron Projection Development,Biological process
+GO:0010977,Negative Regulation Of Neuron Projection Development,Biological process
+GO:0031344,Regulation Of Cell Projection Organization,Biological process
+GO:0031345,Negative Regulation Of Cell Projection Organization,Biological process
+GO:0043065,Positive Regulation Of Apoptotic Process,Biological process
+GO:0043068,Positive Regulation Of Programmed Cell Death,Biological process
+GO:0120035,Regulation Of Plasma Membrane Bounded Cell Projection Organization,Biological process
+GO:1903018,Regulation Of Glycoprotein Metabolic Process,Biological process
+GO:2001233,Regulation Of Apoptotic Signaling Pathway,Biological process
+GO:2001235,Positive Regulation Of Apoptotic Signaling Pathway,Biological process
+GO:2001236,Regulation Of Extrinsic Apoptotic Signaling Pathway,Biological process
+GO:2001238,Positive Regulation Of Extrinsic Apoptotic Signaling Pathway,Biological process
+GO:0001540,Amyloid-Beta Binding,Molecular Function
+GO:0000323,Lytic Vacuole,Cellular Component
+GO:0005764,Lysosome,Cellular Component
+GO:0005765,Lysosomal Membrane,Cellular Component
+GO:0005773,Vacuole,Cellular Component
+GO:0005774,Vacuolar Membrane,Cellular Component
+GO:0098852,Lytic Vacuole Membrane,Cellular Component
+GO:0001894,Tissue Homeostasis,Biological process
+GO:0006955,Immune Response,Biological process
+GO:0043129,Surfactant Homeostasis,Biological process
+GO:0045087,Innate Immune Response,Biological process
+GO:0048871,Multicellular Organismal Homeostasis,Biological process
+GO:0048875,Chemical Homeostasis Within A Tissue,Biological process
+GO:0050764,Regulation Of Phagocytosis,Biological process
+GO:0050766,Positive Regulation Of Phagocytosis,Biological process
+GO:0060249,Anatomical Structure Homeostasis,Biological process
+GO:0005581,Collagen Trimer,Cellular Component
+GO:0005768,Endosome,Cellular Component
+GO:0005770,Late Endosome,Cellular Component
+GO:0005771,Multivesicular Body,Cellular Component
+GO:0005791,Rough Endoplasmic Reticulum,Cellular Component
+GO:0043085,Positive Regulation Of Catalytic Activity,Biological process
+GO:0043087,Regulation Of Gtpase Activity,Biological process
+GO:0043547,Positive Regulation Of Gtpase Activity,Biological process
+GO:0044093,Positive Regulation Of Molecular Function,Biological process
+GO:0051056,Regulation Of Small Gtpase Mediated Signal Transduction,Biological process
+GO:0051336,Regulation Of Hydrolase Activity,Biological process
+GO:0051345,Positive Regulation Of Hydrolase Activity,Biological process
+GO:0090630,Activation Of Gtpase Activity,Biological process
+GO:0005096,Gtpase Activator Activity,Molecular Function
+GO:0008047,Enzyme Activator Activity,Molecular Function
+GO:0030234,Enzyme Regulator Activity,Molecular Function
+GO:0030695,Gtpase Regulator Activity,Molecular Function
+GO:0060589,Nucleoside-Triphosphatase Regulator Activity,Molecular Function
+GO:0098772,Molecular Function Regulator Activity,Molecular Function
+GO:0009636,Response To Toxic Substance,Biological process
+GO:0097237,Cellular Response To Toxic Substance,Biological process
+GO:0098754,Detoxification,Biological process
+GO:0098869,Cellular Oxidant Detoxification,Biological process
+GO:1990748,Cellular Detoxification,Biological process
+GO:0016209,Antioxidant Activity,Molecular Function
+GO:0016684,"Oxidoreductase Activity, Acting On Peroxide As Acceptor",Molecular Function
+GO:0051920,Peroxiredoxin Activity,Molecular Function
+GO:0007584,Response To Nutrient,Biological process
+GO:0009991,Response To Extracellular Stimulus,Biological process
+GO:0014074,Response To Purine-Containing Compound,Biological process
+GO:0031667,Response To Nutrient Levels,Biological process
+GO:0046683,Response To Organophosphorus,Biological process
+GO:0051591,Response To Camp,Biological process
+GO:0003863,3-Methyl-2-Oxobutanoate Dehydrogenase (2-Methylpropanoyl-Transferring) Activity,Molecular Function
+GO:0016624,"Oxidoreductase Activity, Acting On The Aldehyde Or Oxo Group Of Donors, Disulfide As Acceptor",Molecular Function
+GO:0016903,"Oxidoreductase Activity, Acting On The Aldehyde Or Oxo Group Of Donors",Molecular Function
+GO:0005947,Mitochondrial Alpha-Ketoglutarate Dehydrogenase Complex,Cellular Component
+GO:0030062,Mitochondrial Tricarboxylic Acid Cycle Enzyme Complex,Cellular Component
+GO:0045239,Tricarboxylic Acid Cycle Enzyme Complex,Cellular Component
+GO:0045240,Dihydrolipoyl Dehydrogenase Complex,Cellular Component
+GO:1990204,Oxidoreductase Complex,Cellular Component
+GO:0032008,Positive Regulation Of Tor Signaling,Biological process
+GO:1902533,Positive Regulation Of Intracellular Signal Transduction,Biological process
+GO:0005085,Guanyl-Nucleotide Exchange Factor Activity,Molecular Function
+GO:0060090,Molecular Adaptor Activity,Molecular Function
+GO:0010008,Endosome Membrane,Cellular Component
+GO:0031902,Late Endosome Membrane,Cellular Component
+GO:0032045,Guanyl-Nucleotide Exchange Factor Complex,Cellular Component
+GO:0045121,Membrane Raft,Cellular Component
+GO:0071986,Ragulator Complex,Cellular Component
+GO:0098857,Membrane Microdomain,Cellular Component
+GO:0006390,Mitochondrial Transcription,Biological process
+GO:0000313,Organellar Ribosome,Cellular Component
+GO:0000315,Organellar Large Ribosomal Subunit,Cellular Component
+GO:0005761,Mitochondrial Ribosome,Cellular Component
+GO:0005762,Mitochondrial Large Ribosomal Subunit,Cellular Component
+GO:0006397,Mrna Processing,Biological process
+GO:0006986,Response To Unfolded Protein,Biological process
+GO:0030968,Endoplasmic Reticulum Unfolded Protein Response,Biological process
+GO:0033674,Positive Regulation Of Kinase Activity,Biological process
+GO:0034620,Cellular Response To Unfolded Protein,Biological process
+GO:0035966,Response To Topologically Incorrect Protein,Biological process
+GO:0035967,Cellular Response To Topologically Incorrect Protein,Biological process
+GO:0036498,Ire1-Mediated Unfolded Protein Response,Biological process
+GO:0043405,Regulation Of Map Kinase Activity,Biological process
+GO:0043406,Positive Regulation Of Map Kinase Activity,Biological process
+GO:0043410,Positive Regulation Of Mapk Cascade,Biological process
+GO:0043506,Regulation Of Jun Kinase Activity,Biological process
+GO:0043507,Positive Regulation Of Jun Kinase Activity,Biological process
+GO:0045859,Regulation Of Protein Kinase Activity,Biological process
+GO:0045860,Positive Regulation Of Protein Kinase Activity,Biological process
+GO:0051347,Positive Regulation Of Transferase Activity,Biological process
+GO:0071900,Regulation Of Protein Serine/Threonine Kinase Activity,Biological process
+GO:0071902,Positive Regulation Of Protein Serine/Threonine Kinase Activity,Biological process
+GO:0051082,Unfolded Protein Binding,Molecular Function
+GO:0140534,Endoplasmic Reticulum Protein-Containing Complex,Cellular Component
+GO:1990604,Ire1-Traf2-Ask1 Complex,Cellular Component
+GO:0005543,Phospholipid Binding,Molecular Function
+GO:0010314,Phosphatidylinositol-5-Phosphate Binding,Molecular Function
+GO:0032266,Phosphatidylinositol-3-Phosphate Binding,Molecular Function
+GO:0035091,Phosphatidylinositol Binding,Molecular Function
+GO:0070273,Phosphatidylinositol-4-Phosphate Binding,Molecular Function
+GO:0080025,"Phosphatidylinositol-3,5-Bisphosphate Binding",Molecular Function
+GO:1901981,Phosphatidylinositol Phosphate Binding,Molecular Function
+GO:1902936,Phosphatidylinositol Bisphosphate Binding,Molecular Function
+GO:0014069,Postsynaptic Density,Cellular Component
+GO:0032279,Asymmetric Synapse,Cellular Component
+GO:0098978,Glutamatergic Synapse,Cellular Component
+GO:0098984,Neuron To Neuron Synapse,Cellular Component
+GO:0099572,Postsynaptic Specialization,Cellular Component
+GO:0006605,Protein Targeting,Biological process
+GO:0006626,Protein Targeting To Mitochondrion,Biological process
+GO:0007008,Outer Mitochondrial Membrane Organization,Biological process
+GO:0045040,Protein Insertion Into Mitochondrial Outer Membrane,Biological process
+GO:0051204,Protein Insertion Into Mitochondrial Membrane,Biological process
+GO:0008320,Protein Transmembrane Transporter Activity,Molecular Function
+GO:0022884,Macromolecule Transmembrane Transporter Activity,Molecular Function
+GO:0140318,Protein Transporter Activity,Molecular Function
+GO:0005742,Mitochondrial Outer Membrane Translocase Complex,Cellular Component
+GO:0098799,Outer Mitochondrial Membrane Protein Complex,Cellular Component
+GO:0001885,Endothelial Cell Development,Biological process
+GO:0002064,Epithelial Cell Development,Biological process
+GO:0002065,Columnar/Cuboidal Epithelial Cell Differentiation,Biological process
+GO:0002066,Columnar/Cuboidal Epithelial Cell Development,Biological process
+GO:0002067,Glandular Epithelial Cell Differentiation,Biological process
+GO:0002068,Glandular Epithelial Cell Development,Biological process
+GO:0002521,Leukocyte Differentiation,Biological process
+GO:0002573,Myeloid Leukocyte Differentiation,Biological process
+GO:0003158,Endothelium Development,Biological process
+GO:0006662,Glycerol Ether Metabolic Process,Biological process
+GO:0006954,Inflammatory Response,Biological process
+GO:0008611,Ether Lipid Biosynthetic Process,Biological process
+GO:0018904,Ether Metabolic Process,Biological process
+GO:0030223,Neutrophil Differentiation,Biological process
+GO:0030851,Granulocyte Differentiation,Biological process
+GO:0045446,Endothelial Cell Differentiation,Biological process
+GO:0046485,Ether Lipid Metabolic Process,Biological process
+GO:0046504,Glycerol Ether Biosynthetic Process,Biological process
+GO:0061028,Establishment Of Endothelial Barrier,Biological process
+GO:0097384,Cellular Lipid Biosynthetic Process,Biological process
+GO:1901503,Ether Biosynthetic Process,Biological process
+GO:1903131,Mononuclear Cell Differentiation,Biological process
+GO:0004313,[Acyl-Carrier-Protein] S-Acetyltransferase Activity,Molecular Function
+GO:0004314,[Acyl-Carrier-Protein] S-Malonyltransferase Activity,Molecular Function
+GO:0004315,3-Oxoacyl-[Acyl-Carrier-Protein] Synthase Activity,Molecular Function
+GO:0004316,3-Oxoacyl-[Acyl-Carrier-Protein] Reductase (Nadph) Activity,Molecular Function
+GO:0004317,3-Hydroxypalmitoyl-[Acyl-Carrier-Protein] Dehydratase Activity,Molecular Function
+GO:0004320,Oleoyl-[Acyl-Carrier-Protein] Hydrolase Activity,Molecular Function
+GO:0008659,(3R)-Hydroxymyristoyl-[Acyl-Carrier-Protein] Dehydratase Activity,Molecular Function
+GO:0008693,3-Hydroxydecanoyl-[Acyl-Carrier-Protein] Dehydratase Activity,Molecular Function
+GO:0016295,Myristoyl-[Acyl-Carrier-Protein] Hydrolase Activity,Molecular Function
+GO:0016296,Palmitoyl-[Acyl-Carrier-Protein] Hydrolase Activity,Molecular Function
+GO:0016297,Acyl-[Acyl-Carrier-Protein] Hydrolase Activity,Molecular Function
+GO:0016407,Acetyltransferase Activity,Molecular Function
+GO:0016417,S-Acyltransferase Activity,Molecular Function
+GO:0016418,S-Acetyltransferase Activity,Molecular Function
+GO:0016419,S-Malonyltransferase Activity,Molecular Function
+GO:0016420,Malonyltransferase Activity,Molecular Function
+GO:0016627,"Oxidoreductase Activity, Acting On The Ch-Ch Group Of Donors",Molecular Function
+GO:0016628,"Oxidoreductase Activity, Acting On The Ch-Ch Group Of Donors, Nad Or Nadp As Acceptor",Molecular Function
+GO:0016790,Thiolester Hydrolase Activity,Molecular Function
+GO:0019171,3-Hydroxyacyl-[Acyl-Carrier-Protein] Dehydratase Activity,Molecular Function
+GO:0031177,Phosphopantetheine Binding,Molecular Function
+GO:0047117,"Enoyl-[Acyl-Carrier-Protein] Reductase (Nadph, A-Specific) Activity",Molecular Function
+GO:0047451,3-Hydroxyoctanoyl-[Acyl-Carrier-Protein] Dehydratase Activity,Molecular Function
+GO:0072341,Modified Amino Acid Binding,Molecular Function
+GO:0042470,Melanosome,Cellular Component
+GO:0048770,Pigment Granule,Cellular Component
+GO:0009615,Response To Virus,Biological process
+GO:0051607,Defense Response To Virus,Biological process
+GO:0140546,Defense Response To Symbiont,Biological process
+GO:0019433,Triglyceride Catabolic Process,Biological process
+GO:0034367,Protein-Containing Complex Remodeling,Biological process
+GO:0034368,Protein-Lipid Complex Remodeling,Biological process
+GO:0034369,Plasma Lipoprotein Particle Remodeling,Biological process
+GO:0034370,Triglyceride-Rich Lipoprotein Particle Remodeling,Biological process
+GO:0046461,Neutral Lipid Catabolic Process,Biological process
+GO:0046464,Acylglycerol Catabolic Process,Biological process
+GO:0046503,Glycerolipid Catabolic Process,Biological process
+GO:0071825,Protein-Lipid Complex Subunit Organization,Biological process
+GO:0071827,Plasma Lipoprotein Particle Organization,Biological process
+GO:0097006,Regulation Of Plasma Lipoprotein Particle Levels,Biological process
+GO:0004465,Lipoprotein Lipase Activity,Molecular Function
+GO:0004806,Triglyceride Lipase Activity,Molecular Function
+GO:0008970,Phospholipase A1 Activity,Molecular Function
+GO:0043395,Heparan Sulfate Proteoglycan Binding,Molecular Function
+GO:0052739,Phosphatidylserine 1-Acylhydrolase Activity,Molecular Function
+GO:0052740,1-Acyl-2-Lysophosphatidylserine Acylhydrolase Activity,Molecular Function
+GO:0071813,Lipoprotein Particle Binding,Molecular Function
+GO:0071814,Protein-Lipid Complex Binding,Molecular Function
+GO:0032994,Protein-Lipid Complex,Cellular Component
+GO:0034358,Plasma Lipoprotein Particle,Cellular Component
+GO:0034361,Very-Low-Density Lipoprotein Particle,Cellular Component
+GO:0034385,Triglyceride-Rich Plasma Lipoprotein Particle,Cellular Component
+GO:0042627,Chylomicron,Cellular Component
+GO:1990777,Lipoprotein Particle,Cellular Component
+GO:0002244,Hematopoietic Progenitor Cell Differentiation,Biological process
+GO:0002762,Negative Regulation Of Myeloid Leukocyte Differentiation,Biological process
+GO:0022409,Positive Regulation Of Cell-Cell Adhesion,Biological process
+GO:0030510,Regulation Of Bmp Signaling Pathway,Biological process
+GO:0030514,Negative Regulation Of Bmp Signaling Pathway,Biological process
+GO:0032925,Regulation Of Activin Receptor Signaling Pathway,Biological process
+GO:0032926,Negative Regulation Of Activin Receptor Signaling Pathway,Biological process
+GO:0045638,Negative Regulation Of Myeloid Cell Differentiation,Biological process
+GO:0045671,Negative Regulation Of Osteoclast Differentiation,Biological process
+GO:0045785,Positive Regulation Of Cell Adhesion,Biological process
+GO:0051241,Negative Regulation Of Multicellular Organismal Process,Biological process
+GO:0090287,Regulation Of Cellular Response To Growth Factor Stimulus,Biological process
+GO:0090288,Negative Regulation Of Cellular Response To Growth Factor Stimulus,Biological process
+GO:1902106,Negative Regulation Of Leukocyte Differentiation,Biological process
+GO:1903707,Negative Regulation Of Hemopoiesis,Biological process
+GO:0001968,Fibronectin Binding,Molecular Function
+GO:0048185,Activin Binding,Molecular Function
+GO:0003012,Muscle System Process,Biological process
+GO:0006936,Muscle Contraction,Biological process
+GO:0000146,Microfilament Motor Activity,Molecular Function
+GO:0003774,Cytoskeletal Motor Activity,Molecular Function
+GO:0005516,Calmodulin Binding,Molecular Function
+GO:0016459,Myosin Complex,Cellular Component
+GO:0016460,Myosin Ii Complex,Cellular Component
+GO:0030016,Myofibril,Cellular Component
+GO:0032982,Myosin Filament,Cellular Component
+GO:0043292,Contractile Fiber,Cellular Component
+GO:0050714,Positive Regulation Of Protein Secretion,Biological process
+GO:0051047,Positive Regulation Of Secretion,Biological process
+GO:0051222,Positive Regulation Of Protein Transport,Biological process
+GO:1903532,Positive Regulation Of Secretion By Cell,Biological process
+GO:1903829,Positive Regulation Of Protein Localization,Biological process
+GO:1904951,Positive Regulation Of Establishment Of Protein Localization,Biological process
+GO:0030017,Sarcomere,Cellular Component
+GO:0031430,M Band,Cellular Component
+GO:0031672,A Band,Cellular Component
+GO:0000018,Regulation Of Dna Recombination,Biological process
+GO:0000723,Telomere Maintenance,Biological process
+GO:0002637,Regulation Of Immunoglobulin Production,Biological process
+GO:0002697,Regulation Of Immune Effector Process,Biological process
+GO:0002698,Negative Regulation Of Immune Effector Process,Biological process
+GO:0002700,Regulation Of Production Of Molecular Mediator Of Immune Response,Biological process
+GO:0002701,Negative Regulation Of Production Of Molecular Mediator Of Immune Response,Biological process
+GO:0002703,Regulation Of Leukocyte Mediated Immunity,Biological process
+GO:0002704,Negative Regulation Of Leukocyte Mediated Immunity,Biological process
+GO:0002706,Regulation Of Lymphocyte Mediated Immunity,Biological process
+GO:0002707,Negative Regulation Of Lymphocyte Mediated Immunity,Biological process
+GO:0002712,Regulation Of B Cell Mediated Immunity,Biological process
+GO:0002713,Negative Regulation Of B Cell Mediated Immunity,Biological process
+GO:0002819,Regulation Of Adaptive Immune Response,Biological process
+GO:0002820,Negative Regulation Of Adaptive Immune Response,Biological process
+GO:0002822,Regulation Of Adaptive Immune Response Based On Somatic Recombination Of Immune Receptors Built From Immunoglobulin Superfamily Domains,Biological process
+GO:0002823,Negative Regulation Of Adaptive Immune Response Based On Somatic Recombination Of Immune Receptors Built From Immunoglobulin Superfamily Domains,Biological process
+GO:0002889,Regulation Of Immunoglobulin Mediated Immune Response,Biological process
+GO:0002890,Negative Regulation Of Immunoglobulin Mediated Immune Response,Biological process
+GO:0006281,Dna Repair,Biological process
+GO:0006282,Regulation Of Dna Repair,Biological process
+GO:0006302,Double-Strand Break Repair,Biological process
+GO:0006304,Dna Modification,Biological process
+GO:0006471,Protein Adp-Ribosylation,Biological process
+GO:0006974,Cellular Response To Dna Damage Stimulus,Biological process
+GO:0010564,Regulation Of Cell Cycle Process,Biological process
+GO:0030592,Dna Adp-Ribosylation,Biological process
+GO:0032200,Telomere Organization,Biological process
+GO:0032886,Regulation Of Microtubule-Based Process,Biological process
+GO:0034502,Protein Localization To Chromosome,Biological process
+GO:0045191,Regulation Of Isotype Switching,Biological process
+GO:0045739,Positive Regulation Of Dna Repair,Biological process
+GO:0045910,Negative Regulation Of Dna Recombination,Biological process
+GO:0050776,Regulation Of Immune Response,Biological process
+GO:0050777,Negative Regulation Of Immune Response,Biological process
+GO:0050864,Regulation Of B Cell Activation,Biological process
+GO:0051052,Regulation Of Dna Metabolic Process,Biological process
+GO:0051053,Negative Regulation Of Dna Metabolic Process,Biological process
+GO:0051054,Positive Regulation Of Dna Metabolic Process,Biological process
+GO:0051105,Regulation Of Dna Ligation,Biological process
+GO:0051106,Positive Regulation Of Dna Ligation,Biological process
+GO:0051972,Regulation Of Telomerase Activity,Biological process
+GO:0051974,Negative Regulation Of Telomerase Activity,Biological process
+GO:0060236,Regulation Of Mitotic Spindle Organization,Biological process
+GO:0070212,Protein Poly-Adp-Ribosylation,Biological process
+GO:0070213,Protein Auto-Adp-Ribosylation,Biological process
+GO:0070507,Regulation Of Microtubule Cytoskeleton Organization,Biological process
+GO:0090224,Regulation Of Spindle Organization,Biological process
+GO:1990166,Protein Localization To Site Of Double-Strand Break,Biological process
+GO:2000278,Regulation Of Dna Biosynthetic Process,Biological process
+GO:2000279,Negative Regulation Of Dna Biosynthetic Process,Biological process
+GO:2000779,Regulation Of Double-Strand Break Repair,Biological process
+GO:2000781,Positive Regulation Of Double-Strand Break Repair,Biological process
+GO:2001020,Regulation Of Response To Dna Damage Stimulus,Biological process
+GO:2001022,Positive Regulation Of Response To Dna Damage Stimulus,Biological process
+GO:2001032,Regulation Of Double-Strand Break Repair Via Nonhomologous End Joining,Biological process
+GO:2001034,Positive Regulation Of Double-Strand Break Repair Via Nonhomologous End Joining,Biological process
+GO:0003950,Nad+ Adp-Ribosyltransferase Activity,Molecular Function
+GO:0016757,Glycosyltransferase Activity,Molecular Function
+GO:0016763,Pentosyltransferase Activity,Molecular Function
+GO:1990404,Nad+-Protein Adp-Ribosyltransferase Activity,Molecular Function
+GO:0035861,Site Of Double-Strand Break,Cellular Component
+GO:0045171,Intercellular Bridge,Cellular Component
+GO:0090734,Site Of Dna Damage,Cellular Component
+GO:0009435,Nad Biosynthetic Process,Biological process
+GO:0019359,Nicotinamide Nucleotide Biosynthetic Process,Biological process
+GO:0019362,Pyridine Nucleotide Metabolic Process,Biological process
+GO:0019363,Pyridine Nucleotide Biosynthetic Process,Biological process
+GO:0034213,Quinolinate Catabolic Process,Biological process
+GO:0043648,Dicarboxylic Acid Metabolic Process,Biological process
+GO:0043649,Dicarboxylic Acid Catabolic Process,Biological process
+GO:0046496,Nicotinamide Nucleotide Metabolic Process,Biological process
+GO:0046874,Quinolinate Metabolic Process,Biological process
+GO:0072524,Pyridine-Containing Compound Metabolic Process,Biological process
+GO:0072525,Pyridine-Containing Compound Biosynthetic Process,Biological process
+GO:0072526,Pyridine-Containing Compound Catabolic Process,Biological process
+GO:0004514,Nicotinate-Nucleotide Diphosphorylase (Carboxylating) Activity,Molecular Function
+GO:0000413,Protein Peptidyl-Prolyl Isomerization,Biological process
+GO:0006111,Regulation Of Gluconeogenesis,Biological process
+GO:0006403,Rna Localization,Biological process
+GO:0006457,Protein Folding,Biological process
+GO:0006606,Protein Import Into Nucleus,Biological process
+GO:0006607,Nls-Bearing Protein Import Into Nucleus,Biological process
+GO:0006913,Nucleocytoplasmic Transport,Biological process
+GO:0015931,Nucleobase-Containing Compound Transport,Biological process
+GO:0016925,Protein Sumoylation,Biological process
+GO:0018193,Peptidyl-Amino Acid Modification,Biological process
+GO:0018205,Peptidyl-Lysine Modification,Biological process
+GO:0018208,Peptidyl-Proline Modification,Biological process
+GO:0034504,Protein Localization To Nucleus,Biological process
+GO:0043255,Regulation Of Carbohydrate Biosynthetic Process,Biological process
+GO:0050657,Nucleic Acid Transport,Biological process
+GO:0050658,Rna Transport,Biological process
+GO:0051028,Mrna Transport,Biological process
+GO:0051169,Nuclear Transport,Biological process
+GO:0051170,Import Into Nucleus,Biological process
+GO:0051236,Establishment Of Rna Localization,Biological process
+GO:0051642,Centrosome Localization,Biological process
+GO:0061842,Microtubule Organizing Center Localization,Biological process
+GO:0019789,Sumo Transferase Activity,Molecular Function
+GO:0031267,Small Gtpase Binding,Molecular Function
+GO:0051020,Gtpase Binding,Molecular Function
+GO:0061665,Sumo Ligase Activity,Molecular Function
+GO:0005635,Nuclear Envelope,Cellular Component
+GO:0005642,Annulate Lamellae,Cellular Component
+GO:0005643,Nuclear Pore,Cellular Component
+GO:0016234,Inclusion Body,Cellular Component
+GO:0031965,Nuclear Membrane,Cellular Component
+GO:0042405,Nuclear Inclusion Body,Cellular Component
+GO:0044614,Nuclear Pore Cytoplasmic Filaments,Cellular Component
+GO:0044615,Nuclear Pore Nuclear Basket,Cellular Component
+GO:0106068,Sumo Ligase Complex,Cellular Component
+GO:0006816,Calcium Ion Transport,Biological process
+GO:0006873,Cellular Ion Homeostasis,Biological process
+GO:0006874,Cellular Calcium Ion Homeostasis,Biological process
+GO:0006875,Cellular Metal Ion Homeostasis,Biological process
+GO:0019722,Calcium-Mediated Signaling,Biological process
+GO:0019725,Cellular Homeostasis,Biological process
+GO:0019932,Second-Messenger-Mediated Signaling,Biological process
+GO:0030003,Cellular Cation Homeostasis,Biological process
+GO:0031000,Response To Caffeine,Biological process
+GO:0043279,Response To Alkaloid,Biological process
+GO:0050801,Ion Homeostasis,Biological process
+GO:0051209,Release Of Sequestered Calcium Ion Into Cytosol,Biological process
+GO:0051282,Regulation Of Sequestering Of Calcium Ion,Biological process
+GO:0051283,Negative Regulation Of Sequestering Of Calcium Ion,Biological process
+GO:0055065,Metal Ion Homeostasis,Biological process
+GO:0055074,Calcium Ion Homeostasis,Biological process
+GO:0055080,Cation Homeostasis,Biological process
+GO:0055082,Cellular Chemical Homeostasis,Biological process
+GO:0070588,Calcium Ion Transmembrane Transport,Biological process
+GO:0071415,Cellular Response To Purine-Containing Compound,Biological process
+GO:0072503,Cellular Divalent Inorganic Cation Homeostasis,Biological process
+GO:0072507,Divalent Inorganic Cation Homeostasis,Biological process
+GO:0097553,Calcium Ion Transmembrane Import Into Cytosol,Biological process
+GO:0098771,Inorganic Ion Homeostasis,Biological process
+GO:0005217,Intracellular Ligand-Gated Ion Channel Activity,Molecular Function
+GO:0005219,Ryanodine-Sensitive Calcium-Release Channel Activity,Molecular Function
+GO:0005262,Calcium Channel Activity,Molecular Function
+GO:0005509,Calcium Ion Binding,Molecular Function
+GO:0015085,Calcium Ion Transmembrane Transporter Activity,Molecular Function
+GO:0015276,Ligand-Gated Ion Channel Activity,Molecular Function
+GO:0015278,Calcium-Release Channel Activity,Molecular Function
+GO:0022834,Ligand-Gated Channel Activity,Molecular Function
+GO:0048763,Calcium-Induced Calcium Release Activity,Molecular Function
+GO:0099094,Ligand-Gated Cation Channel Activity,Molecular Function
+GO:0099604,Ligand-Gated Calcium Channel Activity,Molecular Function
+GO:0005790,Smooth Endoplasmic Reticulum,Cellular Component
+GO:0016528,Sarcoplasm,Cellular Component
+GO:0016529,Sarcoplasmic Reticulum,Cellular Component
+GO:0030018,Z Disc,Cellular Component
+GO:0031674,I Band,Cellular Component
+GO:0033017,Sarcoplasmic Reticulum Membrane,Cellular Component
+GO:0001952,Regulation Of Cell-Matrix Adhesion,Biological process
+GO:0002684,Positive Regulation Of Immune System Process,Biological process
+GO:0002685,Regulation Of Leukocyte Migration,Biological process
+GO:0002687,Positive Regulation Of Leukocyte Migration,Biological process
+GO:0002688,Regulation Of Leukocyte Chemotaxis,Biological process
+GO:0002690,Positive Regulation Of Leukocyte Chemotaxis,Biological process
+GO:0010466,Negative Regulation Of Peptidase Activity,Biological process
+GO:0010469,Regulation Of Signaling Receptor Activity,Biological process
+GO:0010755,Regulation Of Plasminogen Activation,Biological process
+GO:0010810,Regulation Of Cell-Substrate Adhesion,Biological process
+GO:0010812,Negative Regulation Of Cell-Substrate Adhesion,Biological process
+GO:0010951,Negative Regulation Of Endopeptidase Activity,Biological process
+GO:0010955,Negative Regulation Of Protein Processing,Biological process
+GO:0016525,Negative Regulation Of Angiogenesis,Biological process
+GO:0022603,Regulation Of Anatomical Structure Morphogenesis,Biological process
+GO:0030193,Regulation Of Blood Coagulation,Biological process
+GO:0030194,Positive Regulation Of Blood Coagulation,Biological process
+GO:0030334,Regulation Of Cell Migration,Biological process
+GO:0030335,Positive Regulation Of Cell Migration,Biological process
+GO:0030336,Negative Regulation Of Cell Migration,Biological process
+GO:0030858,Positive Regulation Of Epithelial Cell Differentiation,Biological process
+GO:0032102,Negative Regulation Of Response To External Stimulus,Biological process
+GO:0032677,Regulation Of Interleukin-8 Production,Biological process
+GO:0032757,Positive Regulation Of Interleukin-8 Production,Biological process
+GO:0033628,Regulation Of Cell Adhesion Mediated By Integrin,Biological process
+GO:0040012,Regulation Of Locomotion,Biological process
+GO:0040013,Negative Regulation Of Locomotion,Biological process
+GO:0040017,Positive Regulation Of Locomotion,Biological process
+GO:0042476,Odontogenesis,Biological process
+GO:0045765,Regulation Of Angiogenesis,Biological process
+GO:0045766,Positive Regulation Of Angiogenesis,Biological process
+GO:0045807,Positive Regulation Of Endocytosis,Biological process
+GO:0045861,Negative Regulation Of Proteolysis,Biological process
+GO:0048260,Positive Regulation Of Receptor-Mediated Endocytosis,Biological process
+GO:0050818,Regulation Of Coagulation,Biological process
+GO:0050820,Positive Regulation Of Coagulation,Biological process
+GO:0050829,Defense Response To Gram-Negative Bacterium,Biological process
+GO:0050920,Regulation Of Chemotaxis,Biological process
+GO:0050921,Positive Regulation Of Chemotaxis,Biological process
+GO:0051130,Positive Regulation Of Cellular Component Organization,Biological process
+GO:0051346,Negative Regulation Of Hydrolase Activity,Biological process
+GO:0051917,Regulation Of Fibrinolysis,Biological process
+GO:0052547,Regulation Of Peptidase Activity,Biological process
+GO:0052548,Regulation Of Endopeptidase Activity,Biological process
+GO:0061041,Regulation Of Wound Healing,Biological process
+GO:0061045,Negative Regulation Of Wound Healing,Biological process
+GO:0071216,Cellular Response To Biotic Stimulus,Biological process
+GO:0071219,Cellular Response To Molecule Of Bacterial Origin,Biological process
+GO:0071222,Cellular Response To Lipopolysaccharide,Biological process
+GO:0071675,Regulation Of Mononuclear Cell Migration,Biological process
+GO:0090303,Positive Regulation Of Wound Healing,Biological process
+GO:0090399,Replicative Senescence,Biological process
+GO:1900046,Regulation Of Hemostasis,Biological process
+GO:1900048,Positive Regulation Of Hemostasis,Biological process
+GO:1901342,Regulation Of Vasculature Development,Biological process
+GO:1901343,Negative Regulation Of Vasculature Development,Biological process
+GO:1902041,Regulation Of Extrinsic Apoptotic Signaling Pathway Via Death Domain Receptors,Biological process
+GO:1903034,Regulation Of Response To Wounding,Biological process
+GO:1903035,Negative Regulation Of Response To Wounding,Biological process
+GO:1903036,Positive Regulation Of Response To Wounding,Biological process
+GO:1903318,Negative Regulation Of Protein Maturation,Biological process
+GO:1904018,Positive Regulation Of Vasculature Development,Biological process
+GO:1904035,Regulation Of Epithelial Cell Apoptotic Process,Biological process
+GO:1904036,Negative Regulation Of Epithelial Cell Apoptotic Process,Biological process
+GO:2000145,Regulation Of Cell Motility,Biological process
+GO:2000146,Negative Regulation Of Cell Motility,Biological process
+GO:2000147,Positive Regulation Of Cell Motility,Biological process
+GO:2000181,Negative Regulation Of Blood Vessel Morphogenesis,Biological process
+GO:2001234,Negative Regulation Of Apoptotic Signaling Pathway,Biological process
+GO:2001237,Negative Regulation Of Extrinsic Apoptotic Signaling Pathway,Biological process
+GO:0002020,Protease Binding,Molecular Function
+GO:0004857,Enzyme Inhibitor Activity,Molecular Function
+GO:0004866,Endopeptidase Inhibitor Activity,Molecular Function
+GO:0004867,Serine-Type Endopeptidase Inhibitor Activity,Molecular Function
+GO:0030414,Peptidase Inhibitor Activity,Molecular Function
+GO:0061134,Peptidase Regulator Activity,Molecular Function
+GO:0061135,Endopeptidase Regulator Activity,Molecular Function
+GO:0043230,Extracellular Organelle,Cellular Component
+GO:0065010,Extracellular Membrane-Bounded Organelle,Cellular Component
+GO:0070062,Extracellular Exosome,Cellular Component
+GO:0097179,Protease Inhibitor Complex,Cellular Component
+GO:1903561,Extracellular Vesicle,Cellular Component
+GO:1904090,Peptidase Inhibitor Complex,Cellular Component
+GO:0006820,Anion Transport,Biological process
+GO:0015711,Organic Anion Transport,Biological process
+GO:0015718,Monocarboxylic Acid Transport,Biological process
+GO:0015727,Lactate Transport,Biological process
+GO:0035873,Lactate Transmembrane Transport,Biological process
+GO:0046942,Carboxylic Acid Transport,Biological process
+GO:0098656,Anion Transmembrane Transport,Biological process
+GO:1903825,Organic Acid Transmembrane Transport,Biological process
+GO:1905039,Carboxylic Acid Transmembrane Transport,Biological process
+GO:0005342,Organic Acid Transmembrane Transporter Activity,Molecular Function
+GO:0008028,Monocarboxylic Acid Transmembrane Transporter Activity,Molecular Function
+GO:0008509,Anion Transmembrane Transporter Activity,Molecular Function
+GO:0008514,Organic Anion Transmembrane Transporter Activity,Molecular Function
+GO:0015129,Lactate Transmembrane Transporter Activity,Molecular Function
+GO:0015291,Secondary Active Transmembrane Transporter Activity,Molecular Function
+GO:0015293,Symporter Activity,Molecular Function
+GO:0046943,Carboxylic Acid Transmembrane Transporter Activity,Molecular Function
+GO:1901618,Organic Hydroxy Compound Transmembrane Transporter Activity,Molecular Function
+GO:0009925,Basal Plasma Membrane,Cellular Component
+GO:0016323,Basolateral Plasma Membrane,Cellular Component
+GO:0016324,Apical Plasma Membrane,Cellular Component
+GO:0045177,Apical Part Of Cell,Cellular Component
+GO:0045178,Basal Part Of Cell,Cellular Component
+GO:0007259,Receptor Signaling Pathway Via Jak-Stat,Biological process
+GO:0019221,Cytokine-Mediated Signaling Pathway,Biological process
+GO:0097696,Receptor Signaling Pathway Via Stat,Biological process
+GO:0005758,Mitochondrial Intermembrane Space,Cellular Component
+GO:0031970,Organelle Envelope Lumen,Cellular Component
+GO:0007600,Sensory Perception,Biological process
+GO:0007605,Sensory Perception Of Sound,Biological process
+GO:0009581,Detection Of External Stimulus,Biological process
+GO:0009582,Detection Of Abiotic Stimulus,Biological process
+GO:0009612,Response To Mechanical Stimulus,Biological process
+GO:0042490,Mechanoreceptor Differentiation,Biological process
+GO:0043583,Ear Development,Biological process
+GO:0048839,Inner Ear Development,Biological process
+GO:0048882,Lateral Line Development,Biological process
+GO:0048925,Lateral Line System Development,Biological process
+GO:0050877,Nervous System Process,Biological process
+GO:0050906,Detection Of Stimulus Involved In Sensory Perception,Biological process
+GO:0050910,Detection Of Mechanical Stimulus Involved In Sensory Perception Of Sound,Biological process
+GO:0050954,Sensory Perception Of Mechanical Stimulus,Biological process
+GO:0050974,Detection Of Mechanical Stimulus Involved In Sensory Perception,Biological process
+GO:0050982,Detection Of Mechanical Stimulus,Biological process
+GO:0051606,Detection Of Stimulus,Biological process
+GO:0060004,Reflex,Biological process
+GO:0060005,Vestibular Reflex,Biological process
+GO:0060113,Inner Ear Receptor Cell Differentiation,Biological process
+GO:0060119,Inner Ear Receptor Cell Development,Biological process
+GO:0008381,Mechanosensitive Ion Channel Activity,Molecular Function
+GO:0010883,Regulation Of Lipid Storage,Biological process
+GO:0010885,Regulation Of Cholesterol Storage,Biological process
+GO:0010888,Negative Regulation Of Lipid Storage,Biological process
+GO:0019216,Regulation Of Lipid Metabolic Process,Biological process
+GO:0019218,Regulation Of Steroid Metabolic Process,Biological process
+GO:0032368,Regulation Of Lipid Transport,Biological process
+GO:0032371,Regulation Of Sterol Transport,Biological process
+GO:0032374,Regulation Of Cholesterol Transport,Biological process
+GO:0090181,Regulation Of Cholesterol Metabolic Process,Biological process
+GO:1905952,Regulation Of Lipid Localization,Biological process
+GO:1905953,Negative Regulation Of Lipid Localization,Biological process
+GO:0016579,Protein Deubiquitination,Biological process
+GO:0070646,Protein Modification By Small Protein Removal,Biological process
+GO:0004843,Cysteine-Type Deubiquitinase Activity,Molecular Function
+GO:0008234,Cysteine-Type Peptidase Activity,Molecular Function
+GO:0019783,Ubiquitin-Like Protein Peptidase Activity,Molecular Function
+GO:0101005,Deubiquitinase Activity,Molecular Function
+GO:0006090,Pyruvate Metabolic Process,Biological process
+GO:0006096,Glycolytic Process,Biological process
+GO:0006165,Nucleoside Diphosphate Phosphorylation,Biological process
+GO:0006757,Atp Generation From Adp,Biological process
+GO:0009132,Nucleoside Diphosphate Metabolic Process,Biological process
+GO:0009135,Purine Nucleoside Diphosphate Metabolic Process,Biological process
+GO:0009141,Nucleoside Triphosphate Metabolic Process,Biological process
+GO:0009144,Purine Nucleoside Triphosphate Metabolic Process,Biological process
+GO:0009179,Purine Ribonucleoside Diphosphate Metabolic Process,Biological process
+GO:0009185,Ribonucleoside Diphosphate Metabolic Process,Biological process
+GO:0009199,Ribonucleoside Triphosphate Metabolic Process,Biological process
+GO:0009205,Purine Ribonucleoside Triphosphate Metabolic Process,Biological process
+GO:0016052,Carbohydrate Catabolic Process,Biological process
+GO:0046031,Adp Metabolic Process,Biological process
+GO:0046034,Atp Metabolic Process,Biological process
+GO:0046939,Nucleotide Phosphorylation,Biological process
+GO:0004332,Fructose-Bisphosphate Aldolase Activity,Molecular Function
+GO:0016832,Aldehyde-Lyase Activity,Molecular Function
+GO:0016854,Racemase And Epimerase Activity,Molecular Function
+GO:0001667,Ameboidal-Type Cell Migration,Biological process
+GO:0001755,Neural Crest Cell Migration,Biological process
+GO:0001778,Plasma Membrane Repair,Biological process
+GO:0002062,Chondrocyte Differentiation,Biological process
+GO:0003413,Chondrocyte Differentiation Involved In Endochondral Bone Morphogenesis,Biological process
+GO:0003416,Endochondral Bone Growth,Biological process
+GO:0003417,Growth Plate Cartilage Development,Biological process
+GO:0003418,Growth Plate Cartilage Chondrocyte Differentiation,Biological process
+GO:0006937,Regulation Of Muscle Contraction,Biological process
+GO:0007009,Plasma Membrane Organization,Biological process
+GO:0010256,Endomembrane System Organization,Biological process
+GO:0014032,Neural Crest Cell Development,Biological process
+GO:0014033,Neural Crest Cell Differentiation,Biological process
+GO:0035265,Organ Growth,Biological process
+GO:0040007,Growth,Biological process
+GO:0044057,Regulation Of System Process,Biological process
+GO:0048589,Developmental Growth,Biological process
+GO:0048863,Stem Cell Differentiation,Biological process
+GO:0048864,Stem Cell Development,Biological process
+GO:0051216,Cartilage Development,Biological process
+GO:0051560,Mitochondrial Calcium Ion Homeostasis,Biological process
+GO:0060348,Bone Development,Biological process
+GO:0060349,Bone Morphogenesis,Biological process
+GO:0060350,Endochondral Bone Morphogenesis,Biological process
+GO:0060351,Cartilage Development Involved In Endochondral Bone Morphogenesis,Biological process
+GO:0061448,Connective Tissue Development,Biological process
+GO:0090257,Regulation Of Muscle System Process,Biological process
+GO:0090497,Mesenchymal Cell Migration,Biological process
+GO:0098868,Bone Growth,Biological process
+GO:0001786,Phosphatidylserine Binding,Molecular Function
+GO:0005496,Steroid Binding,Molecular Function
+GO:0005544,Calcium-Dependent Phospholipid Binding,Molecular Function
+GO:0015485,Cholesterol Binding,Molecular Function
+GO:0032934,Sterol Binding,Molecular Function
+GO:0043178,Alcohol Binding,Molecular Function
+GO:0048306,Calcium-Dependent Protein Binding,Molecular Function
+GO:0016840,Carbon-Nitrogen Lyase Activity,Molecular Function
+GO:0016843,Amine-Lyase Activity,Molecular Function
+GO:0016844,Strictosidine Synthase Activity,Molecular Function
+GO:0000050,Urea Cycle,Biological process
+GO:0001818,Negative Regulation Of Cytokine Production,Biological process
+GO:0002831,Regulation Of Response To Biotic Stimulus,Biological process
+GO:0002832,Negative Regulation Of Response To Biotic Stimulus,Biological process
+GO:0006525,Arginine Metabolic Process,Biological process
+GO:0006527,Arginine Catabolic Process,Biological process
+GO:0006591,Ornithine Metabolic Process,Biological process
+GO:0009064,Glutamine Family Amino Acid Metabolic Process,Biological process
+GO:0009065,Glutamine Family Amino Acid Catabolic Process,Biological process
+GO:0019547,Arginine Catabolic Process To Ornithine,Biological process
+GO:0019627,Urea Metabolic Process,Biological process
+GO:0031348,Negative Regulation Of Defense Response,Biological process
+GO:0071941,Nitrogen Cycle Metabolic Process,Biological process
+GO:0004053,Arginase Activity,Molecular Function
+GO:0016813,"Hydrolase Activity, Acting On Carbon-Nitrogen (But Not Peptide) Bonds, In Linear Amidines",Molecular Function
+GO:0030145,Manganese Ion Binding,Molecular Function
+GO:0031056,Regulation Of Histone Modification,Biological process
+GO:0031063,Regulation Of Histone Deacetylation,Biological process
+GO:0090311,Regulation Of Protein Deacetylation,Biological process
+GO:0006754,Atp Biosynthetic Process,Biological process
+GO:0009142,Nucleoside Triphosphate Biosynthetic Process,Biological process
+GO:0009145,Purine Nucleoside Triphosphate Biosynthetic Process,Biological process
+GO:0009201,Ribonucleoside Triphosphate Biosynthetic Process,Biological process
+GO:0009206,Purine Ribonucleoside Triphosphate Biosynthetic Process,Biological process
+GO:0015986,Proton Motive Force-Driven Atp Synthesis,Biological process
+GO:1902600,Proton Transmembrane Transport,Biological process
+GO:0000276,"Mitochondrial Proton-Transporting Atp Synthase Complex, Coupling Factor F(O)",Cellular Component
+GO:0005753,Mitochondrial Proton-Transporting Atp Synthase Complex,Cellular Component
+GO:0016469,Proton-Transporting Two-Sector Atpase Complex,Cellular Component
+GO:0033177,"Proton-Transporting Two-Sector Atpase Complex, Proton-Transporting Domain",Cellular Component
+GO:0045259,Proton-Transporting Atp Synthase Complex,Cellular Component
+GO:0045263,"Proton-Transporting Atp Synthase Complex, Coupling Factor F(O)",Cellular Component
+GO:0033273,Response To Vitamin,Biological process
+GO:0110148,Biomineralization,Biological process
+GO:1901654,Response To Ketone,Biological process
+GO:0016226,Iron-Sulfur Cluster Assembly,Biological process
+GO:0031163,Metallo-Sulfur Cluster Assembly,Biological process
+GO:0045454,Cell Redox Homeostasis,Biological process
+GO:0051604,Protein Maturation,Biological process
+GO:0055072,Iron Ion Homeostasis,Biological process
+GO:0055076,Transition Metal Ion Homeostasis,Biological process
+GO:0097428,Protein Maturation By Iron-Sulfur Cluster Transfer,Biological process
+GO:0106035,Protein Maturation By [4Fe-4S] Cluster Transfer,Biological process
+GO:1990229,Iron-Sulfur Cluster Assembly Complex,Cellular Component
+GO:0006479,Protein Methylation,Biological process
+GO:0007346,Regulation Of Mitotic Cell Cycle,Biological process
+GO:0007417,Central Nervous System Development,Biological process
+GO:0007420,Brain Development,Biological process
+GO:0007517,Muscle Organ Development,Biological process
+GO:0007610,Behavior,Biological process
+GO:0007611,Learning Or Memory,Biological process
+GO:0007612,Learning,Biological process
+GO:0008213,Protein Alkylation,Biological process
+GO:0008306,Associative Learning,Biological process
+GO:0009952,Anterior/Posterior Pattern Specification,Biological process
+GO:0021953,Central Nervous System Neuron Differentiation,Biological process
+GO:0021954,Central Nervous System Neuron Development,Biological process
+GO:0045786,Negative Regulation Of Cell Cycle,Biological process
+GO:0045930,Negative Regulation Of Mitotic Cell Cycle,Biological process
+GO:0050890,Cognition,Biological process
+GO:0051602,Response To Electrical Stimulus,Biological process
+GO:0060211,Regulation Of Nuclear-Transcribed Mrna Poly(A) Tail Shortening,Biological process
+GO:0060213,Positive Regulation Of Nuclear-Transcribed Mrna Poly(A) Tail Shortening,Biological process
+GO:0060537,Muscle Tissue Development,Biological process
+GO:0060538,Skeletal Muscle Organ Development,Biological process
+GO:0061061,Muscle Structure Development,Biological process
+GO:0061351,Neural Precursor Cell Proliferation,Biological process
+GO:2000177,Regulation Of Neural Precursor Cell Proliferation,Biological process
+GO:2000178,Negative Regulation Of Neural Precursor Cell Proliferation,Biological process
+GO:0003712,Transcription Coregulator Activity,Molecular Function
+GO:0003714,Transcription Corepressor Activity,Molecular Function
+GO:0097194,Execution Phase Of Apoptosis,Biological process
+GO:0004197,Cysteine-Type Endopeptidase Activity,Molecular Function
+GO:0006325,Chromatin Organization,Biological process
+GO:0000792,Heterochromatin,Cellular Component
+GO:0005721,Pericentric Heterochromatin,Cellular Component
+GO:0006935,Chemotaxis,Biological process
+GO:0007186,G Protein-Coupled Receptor Signaling Pathway,Biological process
+GO:0040011,Locomotion,Biological process
+GO:0042330,Taxis,Biological process
+GO:0070098,Chemokine-Mediated Signaling Pathway,Biological process
+GO:1990868,Response To Chemokine,Biological process
+GO:1990869,Cellular Response To Chemokine,Biological process
+GO:0001637,G Protein-Coupled Chemoattractant Receptor Activity,Molecular Function
+GO:0004888,Transmembrane Signaling Receptor Activity,Molecular Function
+GO:0004896,Cytokine Receptor Activity,Molecular Function
+GO:0004930,G Protein-Coupled Receptor Activity,Molecular Function
+GO:0004950,Chemokine Receptor Activity,Molecular Function
+GO:0008528,G Protein-Coupled Peptide Receptor Activity,Molecular Function
+GO:0016493,C-C Chemokine Receptor Activity,Molecular Function
+GO:0140375,Immune Receptor Activity,Molecular Function
+GO:0000226,Microtubule Cytoskeleton Organization,Biological process
+GO:0001539,Cilium Or Flagellum-Dependent Cell Motility,Biological process
+GO:0001578,Microtubule Bundle Formation,Biological process
+GO:0003341,Cilium Movement,Biological process
+GO:0007017,Microtubule-Based Process,Biological process
+GO:0007018,Microtubule-Based Movement,Biological process
+GO:0007281,Germ Cell Development,Biological process
+GO:0007283,Spermatogenesis,Biological process
+GO:0007286,Spermatid Development,Biological process
+GO:0007288,Sperm Axoneme Assembly,Biological process
+GO:0030031,Cell Projection Assembly,Biological process
+GO:0030317,Flagellated Sperm Motility,Biological process
+GO:0035082,Axoneme Assembly,Biological process
+GO:0044458,Motile Cilium Assembly,Biological process
+GO:0044782,Cilium Organization,Biological process
+GO:0048515,Spermatid Differentiation,Biological process
+GO:0060271,Cilium Assembly,Biological process
+GO:0060285,Cilium-Dependent Cell Motility,Biological process
+GO:0060294,Cilium Movement Involved In Cell Motility,Biological process
+GO:0070925,Organelle Assembly,Biological process
+GO:0097722,Sperm Motility,Biological process
+GO:0120031,Plasma Membrane Bounded Cell Projection Assembly,Biological process
+GO:0120316,Sperm Flagellum Assembly,Biological process
+GO:0031514,Motile Cilium,Cellular Component
+GO:0019955,Cytokine Binding,Molecular Function
+GO:0036122,Bmp Binding,Molecular Function
+GO:0009410,Response To Xenobiotic Stimulus,Biological process
+GO:0071466,Cellular Response To Xenobiotic Stimulus,Biological process
+GO:0016712,"Oxidoreductase Activity, Acting On Paired Donors, With Incorporation Or Reduction Of Molecular Oxygen, Reduced Flavin Or Flavoprotein As One Donor, And Incorporation Of One Atom Of Oxygen",Molecular Function
+GO:0070330,Aromatase Activity,Molecular Function
+GO:0005681,Spliceosomal Complex,Cellular Component
+GO:0000302,Response To Reactive Oxygen Species,Biological process
+GO:0006979,Response To Oxidative Stress,Biological process
+GO:0007028,Cytoplasm Organization,Biological process
+GO:0007292,Female Gamete Generation,Biological process
+GO:0007296,Vitellogenesis,Biological process
+GO:0009629,Response To Gravity,Biological process
+GO:0031668,Cellular Response To Extracellular Stimulus,Biological process
+GO:0032570,Response To Progesterone,Biological process
+GO:0042542,Response To Hydrogen Peroxide,Biological process
+GO:0044703,Multi-Organism Reproductive Process,Biological process
+GO:0044706,Multi-Multicellular Organism Process,Biological process
+GO:0045787,Positive Regulation Of Cell Cycle,Biological process
+GO:0051090,Regulation Of Dna-Binding Transcription Factor Activity,Biological process
+GO:0051091,Positive Regulation Of Dna-Binding Transcription Factor Activity,Biological process
+GO:0071496,Cellular Response To External Stimulus,Biological process
+GO:0097305,Response To Alcohol,Biological process
+GO:1902893,Regulation Of Mirna Transcription,Biological process
+GO:1902895,Positive Regulation Of Mirna Transcription,Biological process
+GO:2000142,"Regulation Of Dna-Templated Transcription, Initiation",Biological process
+GO:2000144,"Positive Regulation Of Dna-Templated Transcription, Initiation",Biological process
+GO:2000628,Regulation Of Mirna Metabolic Process,Biological process
+GO:2000630,Positive Regulation Of Mirna Metabolic Process,Biological process
+GO:0008544,Epidermis Development,Biological process
+GO:0009913,Epidermal Cell Differentiation,Biological process
+GO:0030216,Keratinocyte Differentiation,Biological process
+GO:0043588,Skin Development,Biological process
+GO:0010631,Epithelial Cell Migration,Biological process
+GO:0043542,Endothelial Cell Migration,Biological process
+GO:0061484,Hematopoietic Stem Cell Homeostasis,Biological process
+GO:0090130,Tissue Migration,Biological process
+GO:0090132,Epithelium Migration,Biological process
+GO:0003007,Heart Morphogenesis,Biological process
+GO:0003205,Cardiac Chamber Development,Biological process
+GO:0003206,Cardiac Chamber Morphogenesis,Biological process
+GO:0003208,Cardiac Ventricle Morphogenesis,Biological process
+GO:0003222,Ventricular Trabecula Myocardium Morphogenesis,Biological process
+GO:0003229,Ventricular Cardiac Muscle Tissue Development,Biological process
+GO:0003231,Cardiac Ventricle Development,Biological process
+GO:0007178,Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway,Biological process
+GO:0007179,Transforming Growth Factor Beta Receptor Signaling Pathway,Biological process
+GO:0007507,Heart Development,Biological process
+GO:0007519,Skeletal Muscle Tissue Development,Biological process
+GO:0010862,Positive Regulation Of Pathway-Restricted Smad Protein Phosphorylation,Biological process
+GO:0014706,Striated Muscle Tissue Development,Biological process
+GO:0014738,Regulation Of Muscle Hyperplasia,Biological process
+GO:0016202,Regulation Of Striated Muscle Tissue Development,Biological process
+GO:0040009,Regulation Of Growth Rate,Biological process
+GO:0043502,Regulation Of Muscle Adaptation,Biological process
+GO:0045843,Negative Regulation Of Striated Muscle Tissue Development,Biological process
+GO:0045926,Negative Regulation Of Growth,Biological process
+GO:0045967,Negative Regulation Of Growth Rate,Biological process
+GO:0048634,Regulation Of Muscle Organ Development,Biological process
+GO:0048635,Negative Regulation Of Muscle Organ Development,Biological process
+GO:0048641,Regulation Of Skeletal Muscle Tissue Development,Biological process
+GO:0048642,Negative Regulation Of Skeletal Muscle Tissue Development,Biological process
+GO:0048644,Muscle Organ Morphogenesis,Biological process
+GO:0048738,Cardiac Muscle Tissue Development,Biological process
+GO:0051450,Myoblast Proliferation,Biological process
+GO:0055008,Cardiac Muscle Tissue Morphogenesis,Biological process
+GO:0055010,Ventricular Cardiac Muscle Tissue Morphogenesis,Biological process
+GO:0060393,Regulation Of Pathway-Restricted Smad Protein Phosphorylation,Biological process
+GO:0060395,Smad Protein Signal Transduction,Biological process
+GO:0060415,Muscle Tissue Morphogenesis,Biological process
+GO:0061383,Trabecula Morphogenesis,Biological process
+GO:0061384,Heart Trabecula Morphogenesis,Biological process
+GO:0071559,Response To Transforming Growth Factor Beta,Biological process
+GO:0071560,Cellular Response To Transforming Growth Factor Beta Stimulus,Biological process
+GO:0090100,Positive Regulation Of Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway,Biological process
+GO:0110022,Regulation Of Cardiac Muscle Myoblast Proliferation,Biological process
+GO:1901861,Regulation Of Muscle Tissue Development,Biological process
+GO:1901862,Negative Regulation Of Muscle Tissue Development,Biological process
+GO:2000291,Regulation Of Myoblast Proliferation,Biological process
+GO:2000818,Negative Regulation Of Myoblast Proliferation,Biological process
+GO:0005125,Cytokine Activity,Molecular Function
+GO:0008083,Growth Factor Activity,Molecular Function
+GO:0030545,Signaling Receptor Regulator Activity,Molecular Function
+GO:0030546,Signaling Receptor Activator Activity,Molecular Function
+GO:0048018,Receptor Ligand Activity,Molecular Function
+GO:0005881,Cytoplasmic Microtubule,Cellular Component
+GO:0000079,Regulation Of Cyclin-Dependent Protein Serine/Threonine Kinase Activity,Biological process
+GO:0000463,"Maturation Of Lsu-Rrna From Tricistronic Rrna Transcript (Ssu-Rrna, 5.8S Rrna, Lsu-Rrna)",Biological process
+GO:0000470,Maturation Of Lsu-Rrna,Biological process
+GO:0006275,Regulation Of Dna Replication,Biological process
+GO:0008156,Negative Regulation Of Dna Replication,Biological process
+GO:0031396,Regulation Of Protein Ubiquitination,Biological process
+GO:0031397,Negative Regulation Of Protein Ubiquitination,Biological process
+GO:0031400,Negative Regulation Of Protein Modification Process,Biological process
+GO:0031647,Regulation Of Protein Stability,Biological process
+GO:0042273,Ribosomal Large Subunit Biogenesis,Biological process
+GO:0050821,Protein Stabilization,Biological process
+GO:0051098,Regulation Of Binding,Biological process
+GO:0051100,Negative Regulation Of Binding,Biological process
+GO:1903320,Regulation Of Protein Modification By Small Protein Conjugation Or Removal,Biological process
+GO:1903321,Negative Regulation Of Protein Modification By Small Protein Conjugation Or Removal,Biological process
+GO:1904029,Regulation Of Cyclin-Dependent Protein Kinase Activity,Biological process
+GO:0034250,Positive Regulation Of Cellular Amide Metabolic Process,Biological process
+GO:0045727,Positive Regulation Of Translation,Biological process
+GO:0097250,Mitochondrial Respirasome Assembly,Biological process
+GO:0009895,Negative Regulation Of Catabolic Process,Biological process
+GO:0017015,Regulation Of Transforming Growth Factor Beta Receptor Signaling Pathway,Biological process
+GO:0030511,Positive Regulation Of Transforming Growth Factor Beta Receptor Signaling Pathway,Biological process
+GO:0031330,Negative Regulation Of Cellular Catabolic Process,Biological process
+GO:0032435,Negative Regulation Of Proteasomal Ubiquitin-Dependent Protein Catabolic Process,Biological process
+GO:0042177,Negative Regulation Of Protein Catabolic Process,Biological process
+GO:0043627,Response To Estrogen,Biological process
+GO:0050900,Leukocyte Migration,Biological process
+GO:0071634,Regulation Of Transforming Growth Factor Beta Production,Biological process
+GO:0071635,Negative Regulation Of Transforming Growth Factor Beta Production,Biological process
+GO:1901388,Regulation Of Transforming Growth Factor Beta Activation,Biological process
+GO:1901389,Negative Regulation Of Transforming Growth Factor Beta Activation,Biological process
+GO:1901799,Negative Regulation Of Proteasomal Protein Catabolic Process,Biological process
+GO:1903051,Negative Regulation Of Proteolysis Involved In Protein Catabolic Process,Biological process
+GO:1903844,Regulation Of Cellular Response To Transforming Growth Factor Beta Stimulus,Biological process
+GO:1903846,Positive Regulation Of Cellular Response To Transforming Growth Factor Beta Stimulus,Biological process
+GO:2000059,Negative Regulation Of Ubiquitin-Dependent Protein Catabolic Process,Biological process
+GO:0019904,Protein Domain Specific Binding,Molecular Function
+GO:0097718,Disordered Domain Specific Binding,Molecular Function
+GO:0034751,Aryl Hydrocarbon Receptor Complex,Cellular Component
+GO:0043235,Receptor Complex,Cellular Component
+GO:0120293,Dynein Axonemal Particle,Cellular Component
+GO:0007368,Determination Of Left/Right Symmetry,Biological process
+GO:0009799,Specification Of Symmetry,Biological process
+GO:0009855,Determination Of Bilateral Symmetry,Biological process
+GO:0060026,Convergent Extension,Biological process
+GO:0070121,Kupffers Vesicle Development,Biological process
+GO:0007169,Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway,Biological process
+GO:0008286,Insulin Receptor Signaling Pathway,Biological process
+GO:0018108,Peptidyl-Tyrosine Phosphorylation,Biological process
+GO:0018212,Peptidyl-Tyrosine Modification,Biological process
+GO:0032868,Response To Insulin,Biological process
+GO:0032869,Cellular Response To Insulin Stimulus,Biological process
+GO:0046777,Protein Autophosphorylation,Biological process
+GO:0004713,Protein Tyrosine Kinase Activity,Molecular Function
+GO:0004714,Transmembrane Receptor Protein Tyrosine Kinase Activity,Molecular Function
+GO:0005009,Insulin Receptor Activity,Molecular Function
+GO:0016500,Protein-Hormone Receptor Activity,Molecular Function
+GO:0019199,Transmembrane Receptor Protein Kinase Activity,Molecular Function
+GO:0043548,Phosphatidylinositol 3-Kinase Binding,Molecular Function
+GO:0043560,Insulin Receptor Substrate Binding,Molecular Function
+GO:0005899,Insulin Receptor Complex,Cellular Component
+GO:0061695,"Transferase Complex, Transferring Phosphorus-Containing Groups",Cellular Component
+GO:0098802,Plasma Membrane Signaling Receptor Complex,Cellular Component
+GO:1902911,Protein Kinase Complex,Cellular Component
+GO:0001561,Fatty Acid Alpha-Oxidation,Biological process
+GO:0006573,Valine Metabolic Process,Biological process
+GO:0008652,Cellular Amino Acid Biosynthetic Process,Biological process
+GO:0009082,Branched-Chain Amino Acid Biosynthetic Process,Biological process
+GO:0009097,Isoleucine Biosynthetic Process,Biological process
+GO:0009099,Valine Biosynthetic Process,Biological process
+GO:1901607,Alpha-Amino Acid Biosynthetic Process,Biological process
+GO:0003984,Acetolactate Synthase Activity,Molecular Function
+GO:0016744,Transketolase Or Transaldolase Activity,Molecular Function
+GO:0030976,Thiamine Pyrophosphate Binding,Molecular Function
+GO:0050660,Flavin Adenine Dinucleotide Binding,Molecular Function
+GO:0050997,Quaternary Ammonium Group Binding,Molecular Function
+GO:0005948,Acetolactate Synthase Complex,Cellular Component
+GO:0005158,Insulin Receptor Binding,Molecular Function
+GO:0006644,Phospholipid Metabolic Process,Biological process
+GO:0006650,Glycerophospholipid Metabolic Process,Biological process
+GO:0006661,Phosphatidylinositol Biosynthetic Process,Biological process
+GO:0008654,Phospholipid Biosynthetic Process,Biological process
+GO:0032958,Inositol Phosphate Biosynthetic Process,Biological process
+GO:0043647,Inositol Phosphate Metabolic Process,Biological process
+GO:0046165,Alcohol Biosynthetic Process,Biological process
+GO:0046173,Polyol Biosynthetic Process,Biological process
+GO:0046474,Glycerophospholipid Biosynthetic Process,Biological process
+GO:0046488,Phosphatidylinositol Metabolic Process,Biological process
+GO:0046854,Phosphatidylinositol Phosphate Biosynthetic Process,Biological process
+GO:0000828,Inositol Hexakisphosphate Kinase Activity,Molecular Function
+GO:0008440,"Inositol-1,4,5-Trisphosphate 3-Kinase Activity",Molecular Function
+GO:0016776,"Phosphotransferase Activity, Phosphate Group As Acceptor",Molecular Function
+GO:0051766,Inositol Trisphosphate Kinase Activity,Molecular Function
+GO:0042182,Ketone Catabolic Process,Biological process
+GO:0042537,Benzene-Containing Compound Metabolic Process,Biological process
+GO:0070189,Kynurenine Metabolic Process,Biological process
+GO:0097052,L-Kynurenine Metabolic Process,Biological process
+GO:0097053,L-Kynurenine Catabolic Process,Biological process
+GO:0008483,Transaminase Activity,Molecular Function
+GO:0016212,Kynurenine-Oxoglutarate Transaminase Activity,Molecular Function
+GO:0016769,"Transferase Activity, Transferring Nitrogenous Groups",Molecular Function
+GO:0016846,Carbon-Sulfur Lyase Activity,Molecular Function
+GO:0036137,Kynurenine Aminotransferase Activity,Molecular Function
+GO:0047315,Kynurenine-Glyoxylate Transaminase Activity,Molecular Function
+GO:0047804,Cysteine-S-Conjugate Beta-Lyase Activity,Molecular Function
+GO:0001508,Action Potential,Biological process
+GO:0042391,Regulation Of Membrane Potential,Biological process
+GO:0086009,Membrane Repolarization,Biological process
+GO:0086011,Membrane Repolarization During Action Potential,Biological process
+GO:0005242,Inward Rectifier Potassium Channel Activity,Molecular Function
+GO:0006892,Post-Golgi Vesicle-Mediated Transport,Biological process
+GO:0006895,Golgi To Endosome Transport,Biological process
+GO:0010498,Proteasomal Protein Catabolic Process,Biological process
+GO:0016482,Cytosolic Transport,Biological process
+GO:0043161,Proteasome-Mediated Ubiquitin-Dependent Protein Catabolic Process,Biological process
+GO:0005802,Trans-Golgi Network,Cellular Component
+GO:0016605,Pml Body,Cellular Component
+GO:0031461,Cullin-Ring Ubiquitin Ligase Complex,Cellular Component
+GO:0031463,Cul3-Ring Ubiquitin Ligase Complex,Cellular Component
+GO:0098791,Golgi Apparatus Subcompartment,Cellular Component
+GO:0000902,Cell Morphogenesis,Biological process
+GO:0000904,Cell Morphogenesis Involved In Differentiation,Biological process
+GO:0004715,Non-Membrane Spanning Protein Tyrosine Kinase Activity,Molecular Function
+GO:0051219,Phosphoprotein Binding,Molecular Function
+GO:0009898,Cytoplasmic Side Of Plasma Membrane,Cellular Component
+GO:0019897,Extrinsic Component Of Plasma Membrane,Cellular Component
+GO:0019898,Extrinsic Component Of Membrane,Cellular Component
+GO:0031234,Extrinsic Component Of Cytoplasmic Side Of Plasma Membrane,Cellular Component
+GO:0098552,Side Of Membrane,Cellular Component
+GO:0098562,Cytoplasmic Side Of Membrane,Cellular Component
+GO:0007029,Endoplasmic Reticulum Organization,Biological process
+GO:0007030,Golgi Organization,Biological process
+GO:0010638,Positive Regulation Of Organelle Organization,Biological process
+GO:0005537,Mannose Binding,Molecular Function
+GO:0048029,Monosaccharide Binding,Molecular Function
+GO:0005793,Endoplasmic Reticulum-Golgi Intermediate Compartment,Cellular Component
+GO:0030134,Copii-Coated Er To Golgi Transport Vesicle,Cellular Component
+GO:0033116,Endoplasmic Reticulum-Golgi Intermediate Compartment Membrane,Cellular Component
+GO:0005272,Sodium Channel Activity,Molecular Function
+GO:0015081,Sodium Ion Transmembrane Transporter Activity,Molecular Function
+GO:0007272,Ensheathment Of Neurons,Biological process
+GO:0008366,Axon Ensheathment,Biological process
+GO:0042552,Myelination,Biological process
+GO:0019911,Structural Constituent Of Myelin Sheath,Molecular Function
+GO:0001505,Regulation Of Neurotransmitter Levels,Biological process
+GO:0046928,Regulation Of Neurotransmitter Secretion,Biological process
+GO:0050804,Modulation Of Chemical Synaptic Transmission,Biological process
+GO:0051588,Regulation Of Neurotransmitter Transport,Biological process
+GO:0099177,Regulation Of Trans-Synaptic Signaling,Biological process
+GO:0018195,Peptidyl-Arginine Modification,Biological process
+GO:0030961,Peptidyl-Arginine Hydroxylation,Biological process
+GO:0008168,Methyltransferase Activity,Molecular Function
+GO:0016741,"Transferase Activity, Transferring One-Carbon Groups",Molecular Function
+GO:0001657,Ureteric Bud Development,Biological process
+GO:0001658,Branching Involved In Ureteric Bud Morphogenesis,Biological process
+GO:0001763,Morphogenesis Of A Branching Structure,Biological process
+GO:0001822,Kidney Development,Biological process
+GO:0001823,Mesonephros Development,Biological process
+GO:0006940,Regulation Of Smooth Muscle Contraction,Biological process
+GO:0007160,Cell-Matrix Adhesion,Biological process
+GO:0010692,Regulation Of Alkaline Phosphatase Activity,Biological process
+GO:0010811,Positive Regulation Of Cell-Substrate Adhesion,Biological process
+GO:0010921,Regulation Of Phosphatase Activity,Biological process
+GO:0010922,Positive Regulation Of Phosphatase Activity,Biological process
+GO:0031589,Cell-Substrate Adhesion,Biological process
+GO:0033627,Cell Adhesion Mediated By Integrin,Biological process
+GO:0033631,Cell-Cell Adhesion Mediated By Integrin,Biological process
+GO:0035303,Regulation Of Dephosphorylation,Biological process
+GO:0035306,Positive Regulation Of Dephosphorylation,Biological process
+GO:0042692,Muscle Cell Differentiation,Biological process
+GO:0045933,Positive Regulation Of Muscle Contraction,Biological process
+GO:0045987,Positive Regulation Of Smooth Muscle Contraction,Biological process
+GO:0048754,Branching Morphogenesis Of An Epithelial Tube,Biological process
+GO:0051145,Smooth Muscle Cell Differentiation,Biological process
+GO:0060675,Ureteric Bud Morphogenesis,Biological process
+GO:0060993,Kidney Morphogenesis,Biological process
+GO:0061138,Morphogenesis Of A Branching Epithelium,Biological process
+GO:0061326,Renal Tubule Development,Biological process
+GO:0061333,Renal Tubule Morphogenesis,Biological process
+GO:0070372,Regulation Of Erk1 And Erk2 Cascade,Biological process
+GO:0070374,Positive Regulation Of Erk1 And Erk2 Cascade,Biological process
+GO:0072001,Renal System Development,Biological process
+GO:0072006,Nephron Development,Biological process
+GO:0072009,Nephron Epithelium Development,Biological process
+GO:0072028,Nephron Morphogenesis,Biological process
+GO:0072073,Kidney Epithelium Development,Biological process
+GO:0072078,Nephron Tubule Morphogenesis,Biological process
+GO:0072080,Nephron Tubule Development,Biological process
+GO:0072088,Nephron Epithelium Morphogenesis,Biological process
+GO:0072163,Mesonephric Epithelium Development,Biological process
+GO:0072164,Mesonephric Tubule Development,Biological process
+GO:0072171,Mesonephric Tubule Morphogenesis,Biological process
+GO:0098609,Cell-Cell Adhesion,Biological process
+GO:0005178,Integrin Binding,Molecular Function
+GO:0050839,Cell Adhesion Molecule Binding,Molecular Function
+GO:0006576,Cellular Biogenic Amine Metabolic Process,Biological process
+GO:0006595,Polyamine Metabolic Process,Biological process
+GO:0006596,Polyamine Biosynthetic Process,Biological process
+GO:0009308,Amine Metabolic Process,Biological process
+GO:0009309,Amine Biosynthetic Process,Biological process
+GO:0009445,Putrescine Metabolic Process,Biological process
+GO:0009446,Putrescine Biosynthetic Process,Biological process
+GO:0033387,Putrescine Biosynthetic Process From Ornithine,Biological process
+GO:0042401,Cellular Biogenic Amine Biosynthetic Process,Biological process
+GO:0044106,Cellular Amine Metabolic Process,Biological process
+GO:0004586,Ornithine Decarboxylase Activity,Molecular Function
+GO:0006195,Purine Nucleotide Catabolic Process,Biological process
+GO:0006198,Camp Catabolic Process,Biological process
+GO:0009154,Purine Ribonucleotide Catabolic Process,Biological process
+GO:0009166,Nucleotide Catabolic Process,Biological process
+GO:0009214,Cyclic Nucleotide Catabolic Process,Biological process
+GO:0009261,Ribonucleotide Catabolic Process,Biological process
+GO:0046058,Camp Metabolic Process,Biological process
+GO:0046434,Organophosphate Catabolic Process,Biological process
+GO:0072523,Purine-Containing Compound Catabolic Process,Biological process
+GO:1901136,Carbohydrate Derivative Catabolic Process,Biological process
+GO:1901292,Nucleoside Phosphate Catabolic Process,Biological process
+GO:0004112,Cyclic-Nucleotide Phosphodiesterase Activity,Molecular Function
+GO:0004114,"3,5-Cyclic-Nucleotide Phosphodiesterase Activity",Molecular Function
+GO:0004115,"3,5-Cyclic-Amp Phosphodiesterase Activity",Molecular Function
+GO:0008081,Phosphoric Diester Hydrolase Activity,Molecular Function
+GO:0070536,Protein K63-Linked Deubiquitination,Biological process
+GO:0071108,Protein K48-Linked Deubiquitination,Biological process
+GO:0061578,Lys63-Specific Deubiquitinase Activity,Molecular Function
+GO:0001754,Eye Photoreceptor Cell Differentiation,Biological process
+GO:0003170,Heart Valve Development,Biological process
+GO:0009314,Response To Radiation,Biological process
+GO:0009791,Post-Embryonic Development,Biological process
+GO:0016570,Histone Modification,Biological process
+GO:0016571,Histone Methylation,Biological process
+GO:0018216,Peptidyl-Arginine Methylation,Biological process
+GO:0034969,Histone Arginine Methylation,Biological process
+GO:0035904,Aorta Development,Biological process
+GO:0042461,Photoreceptor Cell Development,Biological process
+GO:0042462,Eye Photoreceptor Cell Development,Biological process
+GO:0045165,Cell Fate Commitment,Biological process
+GO:0045580,Regulation Of T Cell Differentiation,Biological process
+GO:0045619,Regulation Of Lymphocyte Differentiation,Biological process
+GO:0046530,Photoreceptor Cell Differentiation,Biological process
+GO:0046634,Regulation Of Alpha-Beta T Cell Activation,Biological process
+GO:0046637,Regulation Of Alpha-Beta T Cell Differentiation,Biological process
+GO:0048565,Digestive Tract Development,Biological process
+GO:0048844,Artery Morphogenesis,Biological process
+GO:0055123,Digestive System Development,Biological process
+GO:0060575,Intestinal Epithelial Cell Differentiation,Biological process
+GO:0060576,Intestinal Epithelial Cell Development,Biological process
+GO:0060840,Artery Development,Biological process
+GO:0060976,Coronary Vasculature Development,Biological process
+GO:0000502,Proteasome Complex,Cellular Component
+GO:0005838,Proteasome Regulatory Particle,Cellular Component
+GO:0008540,"Proteasome Regulatory Particle, Base Subcomplex",Cellular Component
+GO:0022624,Proteasome Accessory Complex,Cellular Component
+GO:0034515,Proteasome Storage Granule,Cellular Component
+GO:1905368,Peptidase Complex,Cellular Component
+GO:1905369,Endopeptidase Complex,Cellular Component
+GO:0034633,Retinol Transport,Biological process
+GO:0035461,Vitamin Transmembrane Transport,Biological process
+GO:0046864,Isoprenoid Transport,Biological process
+GO:0046865,Terpenoid Transport,Biological process
+GO:0051180,Vitamin Transport,Biological process
+GO:0005319,Lipid Transporter Activity,Molecular Function
+GO:0005501,Retinoid Binding,Molecular Function
+GO:0015665,Alcohol Transmembrane Transporter Activity,Molecular Function
+GO:0016918,Retinal Binding,Molecular Function
+GO:0019840,Isoprenoid Binding,Molecular Function
+GO:0019841,Retinol Binding,Molecular Function
+GO:0034632,Retinol Transmembrane Transporter Activity,Molecular Function
+GO:0090482,Vitamin Transmembrane Transporter Activity,Molecular Function
+GO:0006370,7-Methylguanosine Mrna Capping,Biological process
+GO:0009452,7-Methylguanosine Rna Capping,Biological process
+GO:0016556,Mrna Modification,Biological process
+GO:0036260,Rna Capping,Biological process
+GO:0036265,Rna (Guanine-N7)-Methylation,Biological process
+GO:0080009,Mrna Methylation,Biological process
+GO:0106005,Rna 5-Cap (Guanine-N7)-Methylation,Biological process
+GO:0004482,Mrna (Guanine-N7-)-Methyltransferase Activity,Molecular Function
+GO:0008170,N-Methyltransferase Activity,Molecular Function
+GO:0008173,Rna Methyltransferase Activity,Molecular Function
+GO:0008174,Mrna Methyltransferase Activity,Molecular Function
+GO:0008757,S-Adenosylmethionine-Dependent Methyltransferase Activity,Molecular Function
+GO:0005845,Mrna Cap Binding Complex,Cellular Component
+GO:0034518,Rna Cap Binding Complex,Cellular Component
+GO:0000028,Ribosomal Small Subunit Assembly,Biological process
+GO:0006450,Regulation Of Translational Fidelity,Biological process
+GO:0022618,Ribonucleoprotein Complex Assembly,Biological process
+GO:0042255,Ribosome Assembly,Biological process
+GO:0071826,Ribonucleoprotein Complex Subunit Organization,Biological process
+GO:0140694,Non-Membrane-Bounded Organelle Assembly,Biological process
+GO:0022627,Cytosolic Small Ribosomal Subunit,Cellular Component
+GO:0006486,Protein Glycosylation,Biological process
+GO:0009100,Glycoprotein Metabolic Process,Biological process
+GO:0009101,Glycoprotein Biosynthetic Process,Biological process
+GO:0043413,Macromolecule Glycosylation,Biological process
+GO:0070085,Glycosylation,Biological process
+GO:0009267,Cellular Response To Starvation,Biological process
+GO:0031669,Cellular Response To Nutrient Levels,Biological process
+GO:0042149,Cellular Response To Glucose Starvation,Biological process
+GO:0042594,Response To Starvation,Biological process
+GO:0046626,Regulation Of Insulin Receptor Signaling Pathway,Biological process
+GO:0032218,Riboflavin Transport,Biological process
+GO:0032217,Riboflavin Transmembrane Transporter Activity,Molecular Function
+GO:0003333,Amino Acid Transmembrane Transport,Biological process
+GO:0006814,Sodium Ion Transport,Biological process
+GO:0006836,Neurotransmitter Transport,Biological process
+GO:0006865,Amino Acid Transport,Biological process
+GO:0015804,Neutral Amino Acid Transport,Biological process
+GO:0035725,Sodium Ion Transmembrane Transport,Biological process
+GO:0005283,Amino Acid:Sodium Symporter Activity,Molecular Function
+GO:0005343,Organic Acid:Sodium Symporter Activity,Molecular Function
+GO:0005416,Amino Acid:Cation Symporter Activity,Molecular Function
+GO:0015171,Amino Acid Transmembrane Transporter Activity,Molecular Function
+GO:0015175,Neutral Amino Acid Transmembrane Transporter Activity,Molecular Function
+GO:0015294,Solute:Cation Symporter Activity,Molecular Function
+GO:0015370,Solute:Sodium Symporter Activity,Molecular Function
+GO:0006612,Protein Targeting To Membrane,Biological process
+GO:0006613,Cotranslational Protein Targeting To Membrane,Biological process
+GO:0009386,Translational Attenuation,Biological process
+GO:0043457,Regulation Of Cellular Respiration,Biological process
+GO:0043467,Regulation Of Generation Of Precursor Metabolites And Energy,Biological process
+GO:1900407,Regulation Of Cellular Response To Oxidative Stress,Biological process
+GO:1901031,Regulation Of Response To Reactive Oxygen Species,Biological process
+GO:1901032,Negative Regulation Of Response To Reactive Oxygen Species,Biological process
+GO:1901298,Regulation Of Hydrogen Peroxide-Mediated Programmed Cell Death,Biological process
+GO:1901299,Negative Regulation Of Hydrogen Peroxide-Mediated Programmed Cell Death,Biological process
+GO:1901856,Negative Regulation Of Cellular Respiration,Biological process
+GO:1902882,Regulation Of Response To Oxidative Stress,Biological process
+GO:1902883,Negative Regulation Of Response To Oxidative Stress,Biological process
+GO:1903201,Regulation Of Oxidative Stress-Induced Cell Death,Biological process
+GO:1903202,Negative Regulation Of Oxidative Stress-Induced Cell Death,Biological process
+GO:1903205,Regulation Of Hydrogen Peroxide-Induced Cell Death,Biological process
+GO:1903206,Negative Regulation Of Hydrogen Peroxide-Induced Cell Death,Biological process
+GO:2001242,Regulation Of Intrinsic Apoptotic Signaling Pathway,Biological process
+GO:2001243,Negative Regulation Of Intrinsic Apoptotic Signaling Pathway,Biological process
+GO:0019901,Protein Kinase Binding,Molecular Function
+GO:0001933,Negative Regulation Of Protein Phosphorylation,Biological process
+GO:0006469,Negative Regulation Of Protein Kinase Activity,Biological process
+GO:0010506,Regulation Of Autophagy,Biological process
+GO:0010565,Regulation Of Cellular Ketone Metabolic Process,Biological process
+GO:0010827,Regulation Of Glucose Transmembrane Transport,Biological process
+GO:0019217,Regulation Of Fatty Acid Metabolic Process,Biological process
+GO:0031398,Positive Regulation Of Protein Ubiquitination,Biological process
+GO:0032092,Positive Regulation Of Protein Binding,Biological process
+GO:0042304,Regulation Of Fatty Acid Biosynthetic Process,Biological process
+GO:0043393,Regulation Of Protein Binding,Biological process
+GO:0045717,Negative Regulation Of Fatty Acid Biosynthetic Process,Biological process
+GO:0045833,Negative Regulation Of Lipid Metabolic Process,Biological process
+GO:0045922,Negative Regulation Of Fatty Acid Metabolic Process,Biological process
+GO:0046890,Regulation Of Lipid Biosynthetic Process,Biological process
+GO:0051055,Negative Regulation Of Lipid Biosynthetic Process,Biological process
+GO:0051099,Positive Regulation Of Binding,Biological process
+GO:0051438,Regulation Of Ubiquitin-Protein Transferase Activity,Biological process
+GO:0051443,Positive Regulation Of Ubiquitin-Protein Transferase Activity,Biological process
+GO:0062014,Negative Regulation Of Small Molecule Metabolic Process,Biological process
+GO:1903322,Positive Regulation Of Protein Modification By Small Protein Conjugation Or Removal,Biological process
+GO:0004860,Protein Kinase Inhibitor Activity,Molecular Function
+GO:0019207,Kinase Regulator Activity,Molecular Function
+GO:0019210,Kinase Inhibitor Activity,Molecular Function
+GO:0019887,Protein Kinase Regulator Activity,Molecular Function
+GO:0031434,Mitogen-Activated Protein Kinase Kinase Binding,Molecular Function
+GO:0055106,Ubiquitin-Protein Transferase Regulator Activity,Molecular Function
+GO:1902894,Negative Regulation Of Mirna Transcription,Biological process
+GO:2000629,Negative Regulation Of Mirna Metabolic Process,Biological process
